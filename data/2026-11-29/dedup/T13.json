@@ -1,0 +1,50 @@
+{
+  "groups": {
+    "https://www.rte.ie/news/europe/2026/1128/1600975-canary-islands-migrants/": "a",
+    "https://www.rte.ie/news/2026/1128/1600975-canary-islands-boat/": "a",
+    "https://www.rte.ie/news/europe/2026/1128/1600975-canary-islands-boat/": "a",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/at-least-8-migrants-dead-6-airlifted-to-hospital-after-boat-carrying-100-is-rescued-off-spains-canary-islands/articleshow/136235932.cms": "a",
+    "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands": "a",
+    "https://www.dailymail.com/news/article-16328025/DAILY-MAIL-COMMENT-Burnham-overseeing-exodus-Britains-brightest-best.html": "b",
+    "https://www.dailymail.com/news/article-16318105/Violence-theft-neighbourhood-overwhelmed-theyre-men-men-men-LETTICE-BROMOVSKY-reports-Tenerife-holiday-island-hit-new-migrant-crisis.html": "c",
+    "https://timesofindia.indiatimes.com/city/guwahati/rehabilitate-108-bengali-families-displaced-from-jiribam-26-yrs-ago-assam-group-to-centre/articleshow/136230627.cms": "d",
+    "https://blogs.lse.ac.uk/europpblog/2026/11/27/migration-narratives-refugees-europe/": "e",
+    "https://www.devdiscourse.com/article/other/4013552-how-refugee-inflows-are-reshaping-jobs-inflation-and-public-finances-across-the-middle-east": "f",
+    "https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/": "a",
+    "https://www.freemalaysiatoday.com/category/world/2026/11/28/14-found-dead-on-migrant-boat-off-spain-s-canary-islands": "a"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources report different death tolls for the same Canary Islands migrant boat: 14 dead versus at least 8 (or 8 to 10) dead.",
+      "sources": [
+        {
+          "source": "RTE",
+          "url": "https://www.rte.ie/news/europe/2026/1128/1600975-canary-islands-migrants/",
+          "says": "Fourteen people were found dead on the boat carrying about 100 migrants, per EFE"
+        },
+        {
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/at-least-8-migrants-dead-6-airlifted-to-hospital-after-boat-carrying-100-is-rescued-off-spains-canary-islands/articleshow/136235932.cms",
+          "says": "At least eight migrants were found dead, six airlifted to hospital, per maritime rescue authorities"
+        },
+        {
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands",
+          "says": "At least eight found dead, six airlifted in serious condition"
+        },
+        {
+          "source": "Breitbart News",
+          "url": "https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/",
+          "says": "Between eight and 10 migrants found dead, per maritime rescuers speaking to AFP"
+        },
+        {
+          "source": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/14-found-dead-on-migrant-boat-off-spain-s-canary-islands",
+          "says": "14 found dead on the migrant boat"
+        }
+      ]
+    }
+  ]
+}
