@@ -1,0 +1,41 @@
+{
+  "groups": {
+    "https://abcnews.com/US/post-holiday-travelers-face-rough-ride-home-stormy/story?id=138512483": "a",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_30967557-0570-438b-b69e-8923a46165cb": "b",
+    "https://www.yahoo.com/news/weather-news/articles/aftershocks-keep-rattling-los-angeles-142736089.html": "b",
+    "https://biztoc.com/x/2fe7056e80f91782": "b",
+    "https://www.yahoo.com/news/us/article/magnitude-50-earthquake-rattles-los-angeles-area-as-smoke-rises-from-el-segundo-refinery-182502457.html": "b",
+    "https://www.travelandtourworld.com/news/article/alaska-earthquake-triggers-7-4-magnitude-alert-prompting-pacific-coastal-safety-measures/": "c",
+    "https://us.headtopics.com/news/tsunami-evacuation-sirens-sound-across-coastal-washington-90305548": "c",
+    "https://sundayguardianlive.com/world/los-angeles-earthquake-delta-flight-aborts-landing-during-terrifying-50-magnitude-quake-two-aircraft-divert-mid-approach-329915/": "b",
+    "https://www.withinnigeria.com/2026/11/30/alaska-earthquake-7-4-quake-near-aleutian-islands-triggers-tsunami-warning-later-cancelled/": "c",
+    "https://www.newsweek.com/socal-faces-life-threatening-floods-after-king-tides-quake-aftershocks-12777547": "d",
+    "https://www.24newshd.tv/30-Nov-2026/tsunami-alarm-raised-7-5-strong-earthquake-strikes-alaska": "c",
+    "https://bnonews.com/index.php/2026/11/tsunami-sirens-accidentally-activated-in-washington-state-after-alaska-earthquake/": "c",
+    "https://en.tempo.co/read/2124681/qantas-plane-turns-back-midflight-after-debris-found-on-melbourne-runway": "e"
+  },
+  "contradictions": [
+    {
+      "group": "c",
+      "claim_type": "figures",
+      "summary": "Sources give different magnitudes for the same Aleutian Islands earthquake: 7.4 in most reports, 7.5 in one.",
+      "sources": [
+        {
+          "source": "Travel And Tour World",
+          "url": "https://www.travelandtourworld.com/news/article/alaska-earthquake-triggers-7-4-magnitude-alert-prompting-pacific-coastal-safety-measures/",
+          "says": "Alaska earthquake reached magnitude 7.4"
+        },
+        {
+          "source": "Within Nigeria",
+          "url": "https://www.withinnigeria.com/2026/11/30/alaska-earthquake-7-4-quake-near-aleutian-islands-triggers-tsunami-warning-later-cancelled/",
+          "says": "The quake was magnitude 7.4 near the Aleutian Islands"
+        },
+        {
+          "source": "24 News Hd",
+          "url": "https://www.24newshd.tv/30-Nov-2026/tsunami-alarm-raised-7-5-strong-earthquake-strikes-alaska",
+          "says": "A magnitude 7.5 earthquake struck the Aleutian Islands"
+        }
+      ]
+    }
+  ]
+}
