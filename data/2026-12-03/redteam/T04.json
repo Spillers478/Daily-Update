@@ -1,0 +1,119 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Global News"
+      },
+      "author": "Allison Jones",
+      "title": "Childhood immunization rates down from pre-pandemic levels in Ontario: auditor | Globalnews.ca",
+      "description": "Immunization coverage for all routine childhood vaccines is down compared with pre-pandemic levels and \"philosophical\" exemptions for vaccines required to attend school are rising",
+      "url": "https://globalnews.ca/news/12173841/childhood-immunization-rates-ontario/",
+      "urlToImage": "https://globalnews.ca/wp-content/uploads/2026/12/62435ad1fe12dc8a3a49aaa29205aed96a2402774b2b7f13f98b2f8e5c1fe593_fa82ef.jpg?quality=65&strip=all",
+      "publishedAt": "2026-12-01T18:35:26Z",
+      "content": "Immunization coverage for all routine childhood vaccines is down compared with pre-pandemic levels and \u201cphilosophical\u201d exemptions for vaccines required to attend school are on the rise, Ontario\u2019s aud\u2026 [+1503 chars]",
+      "cocom": "USNORTHCOM"
+    },
+    {
+      "source": {
+        "id": "cbc-news",
+        "name": "CBC News"
+      },
+      "author": "Allison Jones, Liam Casey",
+      "title": "Routine childhood immunization rates down from pre-pandemic levels in Ontario, auditor general reports",
+      "description": "Immunization coverage for all routine childhood vaccines is down compared with pre-pandemic levels and \"philosophical\" exemptions for vaccines required to attend school are on the rise, Ontario's auditor general has found.",
+      "url": "https://www.cbc.ca/news/canada/toronto/childhood-routine-vaccines-down-auditor-general-ontario-9.7443344",
+      "urlToImage": "https://i.cbc.ca/ais/d0d3eb5d-8389-4f02-b50a-27f958737426,1796143209626/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4237%2C2383%29%3B",
+      "publishedAt": "2026-12-01T16:58:13Z",
+      "content": "Immunization coverage for all routine childhood vaccines is down compared with pre-pandemic levels and \"philosophical\" exemptions for vaccines required to attend school are on the rise, Ontario's aud\u2026 [+1440 chars]",
+      "cocom": "USNORTHCOM"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Charlotte Gryseels Leonard W. Heyerdahl Tarun Kattumana Stef Dielen ToTran Nguyen Clarissa Simas Heidi J. Larson Tamara Giles-Vernick Corinne Vandermeulen Anne-Mieke Vandamme Nico Vandaele Koen Peeters Grietens Carla Van Riet",
+      "title": "Vaccine hesitancy during the COVID-19 pandemic in Belgium: A mixed-methods study of evolving concerns and experiences",
+      "description": "Vaccine hesitancy during the COVID-19 pandemic has been widely documented, yet less is known about how public concerns evolved over time and how these dynamics can inform preparedness for future vaccination campaigns and health emergencies. We examined the de\u2026",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363359",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363359.g003&size=inline",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "content": "Abstract\r\nVaccine hesitancy during the COVID-19 pandemic has been widely documented, yet less is known about how public concerns evolved over time and how these dynamics can inform preparedness for f\u2026 [+72552 chars]",
+      "cocom": "USEUCOM"
+    },
+    {
+      "title": "UK Detects Meningococcal Disease Outbreak in Southeast London",
+      "url": "https://en.tempo.co/read/2124827/uk-detects-meningococcal-disease-outbreak-in-southeast-london",
+      "description": "UK health authorities report five meningococcal disease cases in southeast London, prompting vaccination and antibiotic measures at three schools.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Tempo.co"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "USEUCOM"
+    },
+    {
+      "title": "Mental health support for nurses should adapt to phases of public health emergency response, Shanghai study suggests",
+      "url": "https://www.eurekalert.org/news-releases/1154186",
+      "description": "A citywide study published in General Psychiatry surveyed public health nurses across all 249 community health centres in Shanghai during the acute-crisis and chronic-strain phases of public health emergency response. Overall distress was lower during prolonged strain, but network analysis showed phase-specific patterns: high effort demands and restlessness were more central during acute crisis, while increased workload and difficulty relaxing dominated chronic strain, suggesting mental health support should adapt to each phase.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Eurekalert!"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "USINDOPACOM"
+    },
+    {
+      "title": "Mathematics, Vol. 14, Pages 4443: Threshold Dynamics and Lyapunov Stability of Time-Delayed Epidemic Models Incorporating Vaccination, Quarantine, and Treatment Interventions",
+      "url": "https://www.mdpi.com/2227-7390/14/23/4443",
+      "description": "Mathematical modeling of infectious diseases provides essential insights for designing effective public health interventions. This paper presents a comprehensive analysis of an epidemic model that incorporates imperfect vaccination, quarantine, and distributed time delays within a population structured by infection status. The susceptible\u2013vaccinated\u2013infected\u2013quarantined\u2013recovered (SVIQR) model addresses diseases conferring permanent immunity. We derive the basic reproduction number R0 and establish the global asymptotic stability of the disease-free equilibrium when R0\u22641 and of the unique endemic equilibrium when R0>1, using Lyapunov functions and LaSalle\u2019s invariance principle. The analysis is extended to incorporate distributed delays that account for biologically realistic waiting times in incubation, quarantine, and recovery processes. For the delayed system, we prove analogous global stability results through the construction of Lyapunov functionals, demonstrating that the threshold dynamics are preserved under realistic time lags. Sensitivity analysis identifies the transmission rate, residual susceptibility factor, recruitment rate, and natural mortality as the most influential parameters on R0d. The model is further extended to evaluate antiviral treatment, revealing a critical treatment efficacy threshold \u03bacr necessary for disease eradication. Numerical simulations illustrate the analytical threshold behavior and examine the effects of treatment efficacy and incubation delay. The results provide a mathematical framework for assessing how vaccination, quarantine, treatment-related transmission reduction, and delayed disease progression may jointly influence epidemic persistence under the assumptions of the model.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Multidisciplinary Digital Publishing Institute"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "Transregional"
+    },
+    {
+      "title": "Russia denies horrific disease is ripping through Moscow as \u2018quarantine measures\u2019 enacted",
+      "url": "https://www.express.co.uk/news/world/2270875/russia-disease-monkeypox-latest-news",
+      "description": "A suspected case of the rare illness has been reported.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Express"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "USEUCOM"
+    },
+    {
+      "title": "Russia denies horrific disease is ripping through Moscow as \u2018quarantine measures\u2019 enacted - Daily Express",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHVKMW41VlJHYWd3TW1BOVRwLXR3dldJMUZwcFZuRVUyVVgxeEpwYmY5N1piZGNDOXFyMlROdU5BM2l6eXJUaU43WFRlcUhfVTJobUxyV0VQNWVUblpDbkZVOXRIT3UyVnRzaHNaMmM2NWxLNmZNNmN2UVhkSFZsbURyT2t4RU5y0gGOAUFVX3lxTE1RcVJ5dFh5UFJnZk90eE5pc25ETE0wQnZYakpjRWhEVl9vYVhQbzVJUjNxeVBNZHhjd2dUUGx3dEozS0hCQXg5TkxESkFHRmwzZGdRVm9NV0tjc0NIaUQwSnBtckdMS3k1MzJmWXRJTHNJVXljNGpwX19tODdTNkJ0UHE0VE9mcUpQRkhZeFE?oc=5",
+      "description": "Russia denies horrific disease is ripping through Moscow as \u2018quarantine measures\u2019 enacted Daily Express Russia Reports New Suspected Mpox Case After St. Petersburg Infections Caspian Post Doctors called the enlargement of the lymph nodes the main sign of monkeypox, which helps to distinguish it from chickenpox and measles eia.media Experts recommend three signs to look out for in order to identify monkeypox. Vietnam.vn How to prevent mpox: symptoms, spread, vaccine and home care Head Topics",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Google News"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "USEUCOM"
+    },
+    {
+      "title": "HIV treatment fails to keep up with detection",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/hiv-treatment-fails-keep-detection-4338996",
+      "description": "Bangladesh has made significant progress in HIV detection, but the proportion of diagnosed patients receiving treatment has remained between 74 and 78 percent over the past seven years, indicating a persistent gap in ensuring access to care.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "The Daily Star"
+      },
+      "_provider": "newsdata.io",
+      "cocom": "USINDOPACOM",
+      "_original_topic_id": "T13"
+    }
+  ]
+}
