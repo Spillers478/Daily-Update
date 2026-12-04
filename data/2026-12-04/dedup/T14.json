@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045": "a",
+    "https://www.newser.com/story/401021/german-embassy-bus-terminal-hit-in-russian-strikes.html": "a",
+    "https://timesofindia.indiatimes.com/world/europe/russian-drone-strikes-kill-17-across-ukraine-damage-german-embassy-in-kyiv/articleshow/136396348.cms": "a",
+    "https://dailycaller.com/2026/12/02/russian-strikes-rock-nato-allies-embassies/": "a",
+    "https://www.bwhealthcareworld.com/article/havana-syndrome-and-its-conspiracy-theories-405877": "b"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources give different nationwide death tolls for the same wave of Russian strikes on Wednesday.",
+      "sources": [
+        {
+          "source": "Newser",
+          "url": "https://www.newser.com/story/401021/german-embassy-bus-terminal-hit-in-russian-strikes.html",
+          "says": "At least 25 people were killed nationwide"
+        },
+        {
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/europe/russian-drone-strikes-kill-17-across-ukraine-damage-german-embassy-in-kyiv/articleshow/136396348.cms",
+          "says": "At least 17 people were killed across Ukraine"
+        }
+      ]
+    }
+  ]
+}
