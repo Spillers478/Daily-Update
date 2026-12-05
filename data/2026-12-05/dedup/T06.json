@@ -1,0 +1,43 @@
+{
+  "groups": {
+    "https://www.bbc.co.uk/news/videos/c6930vzq79l3o": "a",
+    "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282": "a",
+    "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282": "a",
+    "https://biztoc.com/x/137a7355a13f202b": "a",
+    "https://www.freemalaysiatoday.com/category/world/2026/12/04/riots-over-papua-independence-kill-62-in-indonesia": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186958287": "a",
+    "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336": "a",
+    "https://www.freemalaysiatoday.com/category/world/2026/12/03/indonesian-rights-group-calls-for-restraint-following-deadly-papua-riots": "a",
+    "https://dailytimes.com.pk/1591434/death-toll-rises-to-62-in-indonesias-papua-riots/": "a",
+    "https://www.smh.com.au/world/asia/rumours-trigger-deadly-riots-in-papua-20261205-p61k24.html": "a",
+    "https://www.telesurenglish.net/indonesia-papua-death-toll-hits-62-riots/": "a",
+    "https://www.zimbabwesituation.com/news/zimbabwe-people-first-says-it-will-mobilise-for-mass-protests-in-2027-newsday-zimbabwe/": "b",
+    "https://www.thedailystar.net/news/world/news/62-killed-indonesias-papua-riots-tuesday-4352891": "a",
+    "https://www.omanobserver.om/article/1200649/world/asia/papua-riots-toll-hits-64-as-thousands-flee": "a",
+    "https://www.manilatimes.net/2026/12/05/world/asia-oceania/riots-over-papua-self-rule-kill-62-in-indonesia/2483955": "a"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Most sources say police reported 62 deaths from the Papua riots, but one outlet reports a toll of 64.",
+      "sources": [
+        {
+          "source": "Omanobserver",
+          "url": "https://www.omanobserver.om/article/1200649/world/asia/papua-riots-toll-hits-64-as-thousands-flee",
+          "says": "Riots killed 64 people, according to police"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/137a7355a13f202b",
+          "says": "National Police said at least 62 people died"
+        },
+        {
+          "source": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/05/world/asia-oceania/riots-over-papua-self-rule-kill-62-in-indonesia/2483955",
+          "says": "Police spokesman said 62 people died and 69 were injured"
+        }
+      ]
+    }
+  ]
+}
