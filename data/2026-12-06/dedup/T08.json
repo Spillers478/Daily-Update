@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "https://www.rte.ie/news/world/2026/1205/1601817-hostages-taken-in-deadly-pakistan-mine-attack/": "a",
+    "https://www.rte.ie/news/world/2026/1205/1601817-hostages-pakistan-attack/": "a",
+    "https://punchng.com/zamfara-air-strikes-kill-scores-destroy-terrorists-logistics/": "b",
+    "https://axadletimes.com/ax-eye-on-africa/ax-east-africa/senior-al-shabaab-bomb-making-commander-killed.html5": "c",
+    "https://panafricanvisions.com/2026/12/democratic-republic-of-the-congo-in-goma-socioeconomic-reintegration-is-opening-up-new-opportunities-for-children-affected-by-armed-conflict/": "d",
+    "https://www.lewrockwell.com/2026/12/james-bovard/the-absurd-u-s-definition-of-terrorism/": "e",
+    "https://www.cnn.com/2026/12/05/europe/rome-bomb-blasts-homemade-intl": "f",
+    "https://www.thegatewaypundit.com/2026/12/burmas-junta-asks-thailand-stop-drone-smuggling-thai/": "g",
+    "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456": "a",
+    "https://www.freemalaysiatoday.com/category/world/2026/12/05/militants-kill-5-at-barrick-s-pakistan-gold-mine-foreign-hostages-held-950-rescued": "a",
+    "https://newsable.asianetnews.com/world/australian-pm-condemns-deadly-terrorist-attack-on-reko-diq-mine-project-articleshow-dc5z7re": "a",
+    "https://www.lokmattimes.com/international/australia-condemns-militant-attack-at-pakistans-reko-diq-mine-as-experts-call-it-monumental-security-failure-a001-w01/": "a",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/three-foreigners-among-eight-workers-killed-in-terrorist-attack-on-pakistan-mine": "a",
+    "https://dailytimes.com.pk/1591841/tarar-condemns-reko-diq-terrorist-attack-vows-to-eliminate-terrorism/": "a",
+    "https://themunicheye.com/breaking-news/eight-killed-including-three-foreign-nationals-in-attack-on-pakistan-mine-1156": "a",
+    "https://www.nationaltribune.com.au/reko-diq-terrorist-attack/": "a",
+    "https://www.bundle.app/en/breaking-news/albanese-condemns-terrorist-attack-after-australian-hostage-killed-by-militants-in-pakistan-mine-D1033C22-F753-51D0-B328-FD3FFAB89D34": "a",
+    "https://www.nation.com.pk/06-Dec-2026/punjab-cm-maryam-nawaz-condemns-terrorist-attack-reko-diq-project": "a",
+    "https://www.nation.com.pk/06-Dec-2026/pm-shehbaz-condemns-terrorist-attack-reko-diq-mine-camp": "a",
+    "https://www.nation.com.pk/06-Dec-2026/sindh-cm-strongly-condemns-terrorist-attack-reko-diq-project-camp-chagai": "a",
+    "https://www.independent.co.ug/in-war-hit-eastern-drc-calm-is-a-luxury-for-locals/": "h",
+    "https://punchng.com/plateau-bloodbath-survivors-recount-horror-as-youths-report-62-killed/": "i",
+    "https://www.channelstv.com/2026/12/05/plateau-attacks-gov-mutfwang-orders-5pm-motorcycle-ban-closure-of-stations-selling-petrol-in-jerrycans/": "i",
+    "https://thenews-chronicle.com/plateau-massacre-mutfwang-bans-motorcycles-after-5pm-orders-closure-of-fuel-stations-selling-petrol-in-jerrycans/": "i"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources give different death tolls for the Reko Diq attack: five in early reports, eight in later ones, and nine in the prime minister's statement.",
+      "sources": [
+        {
+          "source": "RTE",
+          "url": "https://www.rte.ie/news/world/2026/1205/1601817-hostages-pakistan-attack/",
+          "says": "Militants killed five people and took dozens of hostages"
+        },
+        {
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456",
+          "says": "Militants killed 5 and took hostages"
+        },
+        {
+          "source": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/three-foreigners-among-eight-workers-killed-in-terrorist-attack-on-pakistan-mine",
+          "says": "Eight workers were killed, including three foreigners"
+        },
+        {
+          "source": "Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/world/australian-pm-condemns-deadly-terrorist-attack-on-reko-diq-mine-project-articleshow-dc5z7re",
+          "says": "The attack killed eight, including one Australian"
+        },
+        {
+          "source": "The Nation",
+          "url": "https://www.nation.com.pk/06-Dec-2026/pm-shehbaz-condemns-terrorist-attack-reko-diq-mine-camp",
+          "says": "The attack claimed the lives of three foreign nationals, five Pakistani civilians and one soldier, which makes nine"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "groups": {
+    "https://www.bbc.co.uk/news/videos/c6930vzq79l3o": "a",
+    "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282": "a",
+    "https://www.dw.com/en/indonesia-over-60-killed-in-riots-over-papua-independence/a-80138282": "a",
+    "https://biztoc.com/x/137a7355a13f202b": "a",
+    "https://www.freemalaysiatoday.com/category/world/2026/12/04/riots-over-papua-independence-kill-62-in-indonesia": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186958287": "a",
+    "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336": "a",
+    "https://www.theepochtimes.com/article/day-in-photos-papua-independence-riots-antarctic-research-expedition-and-together-forward-6133323": "a"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Most sources cite police figures of at least 62 dead in the Papua riots, while the Epoch Times photo caption reports 64 dead.",
+      "sources": [
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/137a7355a13f202b",
+          "says": "National Police spokesperson said at least 62 people died in the unrest"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o",
+          "says": "Police say at least 62 people were killed, more than 50 of them civilians"
+        },
+        {
+          "source": "The Epoch Times",
+          "url": "https://www.theepochtimes.com/article/day-in-photos-papua-independence-riots-antarctic-research-expedition-and-together-forward-6133323",
+          "says": "Two days of unrest left 64 people dead and thousands displaced"
+        }
+      ]
+    }
+  ]
+}
