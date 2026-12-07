@@ -1,0 +1,53 @@
+{
+  "groups": {
+    "https://m.economictimes.com/news/international/world-news/balochistan-crisis-pakistans-illusion-of-stability-amid-escalating-insurgency-and-foreign-threats/articleshow/136507624.cms": "j",
+    "https://thewillnews.com/plateau-bloodbath-death-toll-hits-98-2000-homes-razed-as-tinubu-orders-military-offensive/": "a",
+    "https://thesun.ng/updated-plateau-killings-no-quarter-for-perpetrators-as-tinubu-orders-military-offensive/": "a",
+    "https://leadership.ng/plateau-killings-tinubu-orders-military-offensive-directs-arrest-of-attackers/": "a",
+    "https://opiniojuris.org/2026/12/06/aseans-legal-obligations-after-the-gambia-v-myanmar-why-the-manila-review-must-change/": "b",
+    "https://punchng.com/plateau-killings-children-of-imam-who-saved-200-christians-repeat-fathers-act-lg-chair/": "c",
+    "https://punchng.com/plateau-bans-motorcycle-movement-after-5pm-over-fresh-attacks/": "d",
+    "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira": "e",
+    "https://punchng.com/plateau-bloodbath-survivors-recount-horror-as-youths-report-62-killed/": "f",
+    "https://www.cnbctv18.com/india/mumbai-crime-branch-actress-anjali-verma-arrest-foreign-pistols-pakistan-link-20049507.htm": "g",
+    "https://www.news18.com/india/mumbai-actress-anjali-verma-arrested-pakistan-links-four-pistols-live-cartridges-recovered-ws-l-10455756.html": "g",
+    "https://www.lokmattimes.com/mumbai/who-is-anjali-verma-aspiring-actress-arrested-in-mumbai-for-alleged-links-to-lawrence-bishnoi-gang-a517/": "g",
+    "https://www.greatandhra.com/movies/movie-news/actress-arrested-in-mumbai-with-foreign-made-pistols/": "g",
+    "https://www.orissapost.com/four-foreign-made-pistols-recovered-as-mumbai-actress-is-arrested-bishnoi-links-probed/": "g",
+    "https://yespunjab.com/actress-arrested-in-mumbai-with-four-foreign-made-pistols-bishnoi-gang-and-pakistan-links-under-scanner/": "g",
+    "https://telanganatoday.com/mumbai-actress-arrested-in-arms-racket-case": "g",
+    "https://www.lokmattimes.com/national/actress-arrested-in-mumbai-with-foreign-made-pistols-bishnoi-gang-and-pakistan-link-under-scanner-a001-w02/": "g",
+    "https://www.rawstory.com/cuba-2678638667/": "h",
+    "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476": "i",
+    "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976": "i",
+    "https://slashdot.org/firehose.pl?op=view&id=186980873": "i",
+    "https://www.dailymail.com/news/article-16348599/Australian-killed-Pakistan-Reko-Diq.html": "i",
+    "https://english.khabarhub.com/2026/06/578145/": "i",
+    "https://timesofindia.indiatimes.com/world/pakistan/pakistan-says-8-killed-in-terrorist-attack-on-reko-diq-mine-claims-all-terrorists-eliminated/articleshow/136486466.cms": "i",
+    "https://www.app.com.pk/national/azerbaijan-condemns-deadly-terrorist-attack-at-reko-diq-mining-site-in-balochistan/": "i"
+  },
+  "contradictions": [
+    {
+      "group": "i",
+      "claim_type": "figures",
+      "summary": "DW reports at least nine people killed in the Reko Diq attack, while other outlets cite the Pakistani government's count of eight killed.",
+      "sources": [
+        {
+          "source": "DW (English)",
+          "url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476",
+          "says": "attack killed at least nine people, including an Australian and two South Africans"
+        },
+        {
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976",
+          "says": "militants killed eight hostages, including an Australian and two South Africans"
+        },
+        {
+          "source": "Khabarhub.com",
+          "url": "https://english.khabarhub.com/2026/06/578145/",
+          "says": "eight killed, three foreign nationals and five Pakistanis, per the Pakistani government"
+        }
+      ]
+    }
+  ]
+}
