@@ -1,0 +1,63 @@
+{
+  "groups": {
+    "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators/": "d",
+    "https://rt-english.com/news/649780-pakistan-reko-diq-attack/": "a",
+    "https://timesofindia.indiatimes.com/world/pakistan/canadian-company-suspends-operations-at-pakistan-mine-after-militant-attack/articleshow/136512021.cms": "a",
+    "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476": "a",
+    "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186980873": "a",
+    "https://www.dailymail.com/news/article-16348599/Australian-killed-Pakistan-Reko-Diq.html": "a",
+    "https://english.khabarhub.com/2026/06/578145/": "a",
+    "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack": "b",
+    "https://www.app.com.pk/foreign-correspondent/un-security-council-slams-deadly-reko-diq-terrorist-attack-in-balochistan-demands-justice/": "b",
+    "https://www.trtworld.com/article/e401118330bd": "b",
+    "https://www.geo.tv/latest/694244-unsc-condemns-reko-diq-terrorist-attack-calls-for-perpetrators-to-be-held-accountable": "b",
+    "https://www.latestnigeriannews.com/p/483672/troops-neutralise-terrorist-recover-two-ak47-rifles-in-taraba-ambush.html": "e",
+    "https://www.asian-news-channel.tv/un-security-council-condemns-deadly-militant-attack-on-pakistans-reko-diq-mining-camp/": "b",
+    "http://www.ecns.cn/cns-wire/2026-12-08/detail-ihfnrfsz5114551.shtml": "c",
+    "https://dunyanews.tv/en/Pakistan/987072-un-security-council-condemns-deadly-reko-diq-terrorist-attack-": "b",
+    "https://tribune.com.pk/story/2644516/unsc-condemns-reko-diq-terrorist-attack-calls-for-perpetrators-and-sponsors-to-be-brought-to-justi": "b",
+    "https://dailytimes.com.pk/1592838/china-azerbaijan-condemn-terrorist-attack-on-reko-diq-mine/": "c",
+    "https://punchng.com/plateau-killings-mass-burial-for-98-victims-11-missing/": "f",
+    "https://punchng.com/plateau-killings-obi-cancels-political-engagements-to-mourn-victims/": "g",
+    "https://punchng.com/plateau-killings-children-of-imam-who-saved-200-christians-repeat-fathers-act-lg-chair/": "h",
+    "https://punchng.com/plateau-bans-motorcycle-movement-after-5pm-over-fresh-attacks/": "i",
+    "https://punchng.com/plateau-killings-atiku-urges-tinubu-to-protect-affected-communities/": "j",
+    "https://punchng.com/plateau-attacks-death-toll-rises-to-80-many-still-missing-youth-group/": "k",
+    "https://www.arise.tv/igp-disu-visits-plateau-inspects-security-operations-in-attack-hit-barkin-ladi/": "l"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources give different death tolls for the Reko Diq attack: eight killed in some reports, nine (at least) in others.",
+      "sources": [
+        {
+          "source": "Rt-english.com",
+          "url": "https://rt-english.com/news/649780-pakistan-reko-diq-attack/",
+          "says": "Eight mining personnel were killed, including three foreigners"
+        },
+        {
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976",
+          "says": "Militants killed eight hostages"
+        },
+        {
+          "source": "Khabarhub.com",
+          "url": "https://english.khabarhub.com/2026/06/578145/",
+          "says": "Eight killed: three foreign nationals and five Pakistanis"
+        },
+        {
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/canadian-company-suspends-operations-at-pakistan-mine-after-militant-attack/articleshow/136512021.cms",
+          "says": "The attack killed nine people, including foreigners"
+        },
+        {
+          "source": "DW (English)",
+          "url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476",
+          "says": "The attack killed at least nine people"
+        }
+      ]
+    }
+  ]
+}
