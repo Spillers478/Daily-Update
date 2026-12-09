@@ -1,0 +1,45 @@
+{
+  "groups": {
+    "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405": "a",
+    "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821": "a",
+    "https://www.huffpost.com/entry/us-military-boat-strike_n_6b15f80ce4b0113c43aba1af": "b",
+    "https://dunyanews.tv/en/Pakistan/987315-pakistans-airstrike-in-afghanistan-former-cia-officer-reveals-repo": "a",
+    "https://newstodaynet.com/2026/12/09/pak-claims-airstrike-in-afghan-targeted-militants/": "a",
+    "https://nagalandpost.com/pakistan-airstrike-on-afghan-security-post-kills-3-wounds-4/": "a",
+    "https://gyanhigyan.com/national/rising-tensions-between-afghanistan-and-pakistan-amid/cid19685025.htm": "c",
+    "https://www.thekabultimes.com/three-martyred-four-injured-in-pak-military-regimes-airstrike-in-nimroz/": "a",
+    "https://gyanhigyan.com/international/escalating-tensions-afghanistan-strikes-back-after/cid19684664.htm": "c",
+    "https://www.jezebel.com/cuba-leaflet-pilot-steven-mylrea-everglades-hiding-fugitive-meat-stick-house-boat-great-lakes-canada-maga": "d",
+    "https://rt-english.com/news/649830-bangladesh-india-drone-incursions/": "e",
+    "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks": "f",
+    "https://www.channelnewsasia.com/east-asia/china-russia-closer-strategic-coordination-6635821": "f",
+    "https://www.dailymail.com/news/article-16353209/Is-France-set-betray-NATO-Two-leading-presidential-candidates-want-country-step-alliance-Zelensky-admits-Im-worried.html": "g",
+    "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee": "h",
+    "https://rt-english.com/russia/649785-nato-stoking-tensions-arctic/": "i",
+    "https://www.newsweek.com/cuba-trump-bloodbath-us-invades-american-soldiers-die-12803937": "j"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Afghan officials report 3 security personnel killed and 4 wounded in the Nimroz strike, while Pakistan claims more than three dozen militants were killed and a former CIA officer claims 25 militants and Taliban personnel died.",
+      "sources": [
+        {
+          "source": "Abcnews.com",
+          "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
+          "says": "Airstrike killed three personnel and wounded four at a security post in Nimroz"
+        },
+        {
+          "source": "News Today",
+          "url": "https://newstodaynet.com/2026/12/09/pak-claims-airstrike-in-afghan-targeted-militants/",
+          "says": "Pakistan claims it hit a militant planning facility and killed more than three dozen militants"
+        },
+        {
+          "source": "Dunyanews",
+          "url": "https://dunyanews.tv/en/Pakistan/987315-pakistans-airstrike-in-afghanistan-former-cia-officer-reveals-repo",
+          "says": "Former CIA officer claims the strike killed 25 militants and Taliban personnel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "groups": {
+    "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators/": "a",
+    "https://punchng.com/mutfwang-promises-plateau-attack-victims-return-home-before-christmas/": "b",
+    "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/": "c",
+    "https://timesofindia.indiatimes.com/world/pakistan/balochistan-militant-attack-blf-claims-pakistan-mining-firm-responsible-for-death/articleshow/136556269.cms": "d",
+    "https://press.un.org/en/2026/sc16528.doc.htm": "e",
+    "https://rt-english.com/news/649780-pakistan-reko-diq-attack/": "d",
+    "https://timesofindia.indiatimes.com/world/pakistan/canadian-company-suspends-operations-at-pakistan-mine-after-militant-attack/articleshow/136512021.cms": "d",
+    "https://english.aaj.tv/news/330484081/10-policemen-abducted-in-militant-attack-on-orakzai-checkpost": "f",
+    "https://www.24newshd.tv/09-Dec-2026/mohsin-naqvi-sarfraz-bugti-visit-cmh-trauma-center-quetta": "g",
+    "https://dailytimes.com.pk/1593409/pakistan-strikes-terrorist-hub-in-afghanistan-and-kills-reko-diq-attack-planner-tarar/": "h",
+    "https://www.urdupoint.com/en/pakistan/interior-minister-cm-balochistan-visit-reko-2307381.html": "i",
+    "https://www.hrnww.com/?p=35235": "j",
+    "https://www.24newshd.tv/08-Dec-2026/mohsin-naqvi-sarfraz-bugti-visit-reko-diq-terrorist-attack": "i",
+    "https://www.brecorder.com/news/40452608/un-security-council-condemns-reko-diq-terrorist-attack": "e",
+    "https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians": "k",
+    "https://punchng.com/plateau-killings-death-toll-rises-to-106-10000-displaced-youth-group/": "l",
+    "https://punchng.com/olawepo-hashim-seeks-au-un-help-over-kebbi-plateau-killings/": "m",
+    "https://punchng.com/plateau-killings-elderly-woman-rescued-after-three-days-youth-group/": "n",
+    "https://punchng.com/plateau-killings-tinubu-targets-sponsors-deploys-more-troops/": "a",
+    "https://www.voanews.com/a/doha-hosts-two-day-meeting-to-coordinate-international-approach-on-afghanistan/8232169.html": "o",
+    "https://timesofindia.indiatimes.com/world/pakistan/born-in-syria-who-is-the-group-behind-pakistan-mine-attack-and-what-does-it-want/articleshow/136513710.cms": "p",
+    "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms": "d"
+  },
+  "contradictions": [
+    {
+      "group": "d",
+      "claim_type": "figures",
+      "summary": "Sources give different death tolls for the Reko Diq attack: eight mining personnel killed versus nine people killed.",
+      "sources": [
+        {
+          "source": "Rt-english.com",
+          "url": "https://rt-english.com/news/649780-pakistan-reko-diq-attack/",
+          "says": "Eight mining personnel were killed, including an Australian and two South Africans."
+        },
+        {
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/canadian-company-suspends-operations-at-pakistan-mine-after-militant-attack/articleshow/136512021.cms",
+          "says": "The attack killed nine individuals, including foreigners."
+        }
+      ]
+    }
+  ]
+}
