@@ -1,0 +1,50 @@
+{
+  "groups": {
+    "https://thedefensepost.com/2026/12/10/colombia-airstrike-clan-members/": "a",
+    "https://www.outlookindia.com/national/anjali-verma-mumbai-arms-case-himachal-woman-punjab-pakistan-weapon-smuggling-drone-network": "b",
+    "https://www.news18.com/india/drones-used-to-drop-weapons-crypto-payments-rs-30-lakh-deal-more-details-emerge-in-anjali-verma-arms-network-ws-l-10460690.html": "b",
+    "https://english.news.cn/20261210/f8ace4425e1943aebcb91713679d8163/c.html": "c",
+    "https://www.dawn.com/news/2050305/cop-martyred-3-injured-in-terrorist-attack-on-lakki-marwat-checkpost": "c",
+    "https://organiser.org/2026/12/10/431786/international/nidal-hasan-execution-revives-jihadist-praise-for-fort-hood-attack-urges-muslims-in-western-militaries-to-emulate-him/": "d",
+    "https://english.news.cn/20261210/8c8f4b11def74f1b914cbb5549bf7630/c.html": "e",
+    "https://en.ara.cat/international/the-president-of-colombia-assures-that-he-was-the-target-of-terrorist-attack-that-has-killed-two-people_1_5938251.html": "e",
+    "https://uk.news.yahoo.com/colombian-president-helicopter-targeted-terrorist-030702319.html": "e",
+    "https://www.aa.com.tr/en/americas/us-expresses-deep-concern-over-attempted-terrorist-attack-targeting-colombian-president/4153799": "e",
+    "https://www.marketscreener.com/news/us-secretary-of-state-rubio-says-he-is-deeply-concerned-about-the-attempted-terrorist-attack-against-ce7850dbdc8ef723": "e",
+    "https://www.seattletimes.com/nation-world/nation-politics/colombias-president-says-he-was-targeted-in-a-terrorist-drone-attack/": "e",
+    "https://www.inkl.com/news/colombian-presidents-helicopter-targeted-in-terrorist-attack": "e",
+    "https://www.cbc.ca/news/world/haiti-carrefour-civilians-flee-carrefour-9.7454786": "f",
+    "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331": "f",
+    "https://punchng.com/plateau-killings-atikus-camp-faults-tinubus-us-trip-demands-visit-to-victims/": "g",
+    "https://www.breitbart.com/faith/2026/12/09/survivors-nigerias-christian-massacre-say-soldiers-did-nothing-to-help/": "g",
+    "https://punchng.com/plateau-killings-middle-belt-forum-demands-arrest-prosecution-of-attackers/": "g",
+    "https://www.christiantoday.com/news/slaughter-of-over-100-christians-in-nigeria-prompts-urgent-calls-for-protection-over-christmas": "g",
+    "https://punchng.com/plateau-killings-jang-demands-security-overhaul/": "g",
+    "https://punchng.com/plateau-attacks-gov-blames-troops-transfer-to-kwara/": "g",
+    "https://www.newtimes.co.rw/article/41094/news/africa/rwandan-envoy-names-fdlr-commanders-operating-alongside-dr-congo-army": "h"
+  },
+  "contradictions": [
+    {
+      "group": "g",
+      "claim_type": "figures",
+      "summary": "Sources give different death tolls for the Plateau State (Barkin Ladi) attacks: 106 versus 109.",
+      "sources": [
+        {
+          "source": "The Punch",
+          "url": "https://punchng.com/plateau-killings-atikus-camp-faults-tinubus-us-trip-demands-visit-to-victims/",
+          "says": "At least 106 people were reportedly killed in Barkin Ladi"
+        },
+        {
+          "source": "The Punch",
+          "url": "https://punchng.com/plateau-killings-middle-belt-forum-demands-arrest-prosecution-of-attackers/",
+          "says": "Attacks in Barkin Ladi and Bokkos reportedly claimed 106 lives"
+        },
+        {
+          "source": "The Punch",
+          "url": "https://punchng.com/plateau-killings-jang-demands-security-overhaul/",
+          "says": "Jang says the coordinated attacks in Barkin Ladi killed 109 people"
+        }
+      ]
+    }
+  ]
+}
