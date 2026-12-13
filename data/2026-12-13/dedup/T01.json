@@ -1,0 +1,42 @@
+{
+  "groups": {
+    "https://www.commondreams.org/news/trump-cuba-invasion-ultimatum": "a",
+    "https://biztoc.com/x/758f28c136f7ef50": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=187037392": "a",
+    "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCzw6uAdE_VIufgu3DvsEmZttx2J0YcHmT5TXEPDTiSflwuh9BvAmS23kadHjlqsAFqOlhmc37ll2BQALINF1aQm3pc47mT": "a",
+    "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray": "b",
+    "https://www.newsbytesapp.com/news/world/bombing-in-saada-prison/story": "c",
+    "https://us.headtopics.com/news/death-toll-from-airstrike-on-houthi-run-prison-in-yemen-90678764": "c",
+    "https://thedefensepost.com/2026/12/12/ethiopian-army-shelling-killed-dozens-of-civilians-in-tigray-human-rights-watch/": "b",
+    "https://www.wkbn.com/news/national-world/ap-tanker-shot-at-in-gulf-of-aden-eisenkot-congratulated-as-new-israeli-leader-and-other-mideast-news/": "c",
+    "https://www.bnionline.net/en/news/airstrike-fears-drive-mass-displacement-across-five-villages-and-two-camps-ponnagyun": "d",
+    "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13": "e",
+    "https://original.antiwar.com/thomas_karat/2026/12/10/nobody-answers-for-americas-biolabs/": "f",
+    "https://www.irishtimes.com/world/asia-pacific/2026/12/11/a-tokyo-killing-lays-bare-the-distrust-between-china-and-japan/": "g",
+    "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/?utm_source=feed": "h"
+  },
+  "contradictions": [
+    {
+      "group": "c",
+      "claim_type": "figures",
+      "summary": "Sources give different death tolls for the same airstrike on the Saada prison in Yemen.",
+      "sources": [
+        {
+          "source": "Newsbytes",
+          "url": "https://www.newsbytesapp.com/news/world/bombing-in-saada-prison/story",
+          "says": "Houthis allege at least 51 killed and 27 injured"
+        },
+        {
+          "source": "Headtopics",
+          "url": "https://us.headtopics.com/news/death-toll-from-airstrike-on-houthi-run-prison-in-yemen-90678764",
+          "says": "Death toll at least 41 killed and more than two dozen wounded, per Houthi health authorities"
+        },
+        {
+          "source": "Wkbn Television",
+          "url": "https://www.wkbn.com/news/national-world/ap-tanker-shot-at-in-gulf-of-aden-eisenkot-congratulated-as-new-israeli-leader-and-other-mideast-news/",
+          "says": "Houthi official says at least 32 prisoners killed"
+        }
+      ]
+    }
+  ]
+}
