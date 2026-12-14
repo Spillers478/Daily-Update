@@ -1,0 +1,39 @@
+{
+  "groups": {
+    "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680": "a",
+    "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications": "a",
+    "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608": "a",
+    "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/": "a",
+    "https://iol.co.za/news/world/2026-12-13-massive-serbian-explosives-factory-blast-registers-as-earthquake-leaves-11-dead-and-town-levelled/": "a",
+    "https://www.thejournal.ie/explosion-factory-serbia-mourning-7257005-Dec2026/": "a",
+    "https://www.koreaherald.com/article/10967807": "a",
+    "https://gulfnews.com/world/europe/serbia-holds-3-days-of-mourning-after-factory-blasts-kill-11-injure-1772-1.500781810": "a",
+    "https://jowhar.com/serbia-observes-national-mourning-after-deadly-factory-explosions/": "a",
+    "https://www.rte.ie/news/world/2026/1213/1602733-serbia-explosion/": "a",
+    "https://www.trtworld.com/article/ee5782ecbc0d": "a"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "CBC reports the death toll rose to 13 after rescuers found two more bodies, while the other outlets report 11 dead.",
+      "sources": [
+        {
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608",
+          "says": "Death toll is 13 after two more bodies were recovered Sunday, with more than 1,700 injured"
+        },
+        {
+          "source": "ABC News (AU)",
+          "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
+          "says": "Blasts killed 11 people and injured 1,700"
+        },
+        {
+          "source": "Gulf News",
+          "url": "https://gulfnews.com/world/europe/serbia-holds-3-days-of-mourning-after-factory-blasts-kill-11-injure-1772-1.500781810",
+          "says": "Blasts killed 11 and injured 1,772"
+        }
+      ]
+    }
+  ]
+}
