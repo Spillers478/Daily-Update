@@ -1,0 +1,48 @@
+{
+  "groups": {
+    "https://www.castanet.net/news/World/641058/British-leader-says-Russia-was-behind-a-cyberattack-on-the-UK-energy-sector-in-June": "a",
+    "https://gulfnews.com/technology/cyberattacks-data-breaches-and-tech-outages-what-shook-the-world-in-2026-1.500783454": "b",
+    "https://www.rnz.co.nz/news/political/3207748/mitchell-rejects-cyber-crisis-but-can-t-guarantee-defences-won-t-be-breached": "c",
+    "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm": "d",
+    "https://biztoc.com/x/e96ed9dd0cb4fc4c": "d",
+    "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874": "e",
+    "https://trak.in/stories/indigo-cancels-281-flights-microsoft-azure-outage-delhi/": "f",
+    "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html": "f",
+    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-cloud-services-disrupted-across-regions-company-confirms-outage-and-says-no-evidence-of-cyberattack-heres-what-happened-and-more/articleshow/136714303.cms": "f",
+    "https://www.dailymail.com/news/article-16366903/cash-australia-cyberattack-atm-albanese.html": "e",
+    "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862": "g",
+    "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PLTFjRVRTYzlMTjBrTW5IQTQ4VnVjd3FscEtHUDRTZ2k2aFU5RWZkUHpzVkNpNkdVYXRGelNucHdGY1Vod1JUREVEY3k2NlBYUnYxUFhic2Y2REh3bk8zZ1FQVnE5RUk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBtZbcfy-SYL_XZgTOIC8g89ypQbcYBPCZ1NpLoFDEDNbrTA4WD1wciZYOEmcK1gDZBc_4kg9lHE40Yg4WGGiyEYdJdChTJ": "h",
+    "https://www.irishtimes.com/world/australia/2026/12/13/australian-pm-calls-for-human-control-of-ai-after-woolworths-takes-180m-hit-from-cyberattack/": "e",
+    "https://www.bbc.co.uk/news/articles/c6lym1534vj5o": "i",
+    "https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html": "e",
+    "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267": "f",
+    "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267": "f",
+    "https://fortune.com/2026/12/13/asia-cyberattacks-korea-japan-australia-woolworths/": "j",
+    "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318": "e",
+    "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073": "k",
+    "https://biztoc.com/x/4093c7a9f58ca8a0": "d",
+    "https://www.dailymail.com/news/article-16365991/woolworths-cyberattack-christmas-supply-shortages-emergency-measures.html": "e",
+    "https://www.breitbart.com/europe/2026/12/13/uk-atomic-energy-authority-suspends-critical-ops-after-cyber-attack/": "l",
+    "https://www.news24.com/business/tech/cyberattack-leaves-woolworths-shelves-in-australia-empty-20261213/": "e",
+    "https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms": "m"
+  },
+  "contradictions": [
+    {
+      "group": "d",
+      "claim_type": "figures",
+      "summary": "Sources differ on how many states were hit by the cyberattacks that took government portals offline.",
+      "sources": [
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/e96ed9dd0cb4fc4c",
+          "says": "Government websites were taken offline in 17 US states"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/4093c7a9f58ca8a0",
+          "says": "The cyberattack struck at least five states"
+        }
+      ]
+    }
+  ]
+}
