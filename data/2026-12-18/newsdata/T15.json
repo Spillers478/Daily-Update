@@ -1,0 +1,497 @@
+{
+  "status": "success",
+  "totalResults": 31,
+  "results": [
+    {
+      "article_id": "6f2b6c11284dc15a4959874041fd2dfa",
+      "link": "https://www.foxweather.com/weather-news/bill-passed-expand-modernize-noaa-hurricane-hunter-fleet",
+      "title": "Senate passes bill to expand and modernize NOAA's Hurricane Hunter fleet",
+      "description": "The Hurricane Hunter Aircraft Recapitalization Act was unanimously approved in an effort to modernize NOAA\u2019s aging Hurricane Hunter fleet.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "fox-weather/extreme-weather/hurricanes",
+        "fox-weather/earth-space/climate",
+        "fox-weather/weather-news/business",
+        "weather-news",
+        "fox-weather/lifestyle/noaa",
+        "fox-weather/weather-news/us",
+        "fox-weather/earth-space/ocean",
+        "acddef95-a280-5ee5-b2d1-b07f631b60ad",
+        "fox-weather/stay22",
+        "fox weather",
+        "fox-weather/weather-news/us/us-regions",
+        "article",
+        "fwx",
+        "fox-weather/earth-space/tech"
+      ],
+      "creator": [
+        "alexandra myers"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "science"
+      ],
+      "datatype": "multimedia",
+      "pubDate": "2026-12-18 01:48:42",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-18 02:01:56",
+      "image_url": "https://static.foxweather.com/www.foxweather.com/content/uploads/2025/10/screenshot-2025-10-29-at-16.20.50.png",
+      "video_url": "https://www.foxweather.com/weather-news/bill-passed-expand-modernize-noaa-hurricane-hunter-fleet",
+      "source_id": "foxweather",
+      "source_name": "Fox Weather",
+      "source_priority": 12022,
+      "source_url": "https://www.foxweather.com",
+      "source_icon": "https://i.newsdata.io/foxweather.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.77,
+        "neutral": 1.11,
+        "positive": 98.12
+      },
+      "ai_tag": [
+        "natural disasters",
+        "climate and weather"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "aee5a88770f1da4cc0c69b16622e054e",
+      "link": "https://www.mdpi.com/2071-1050/18/24/12976",
+      "title": "Sustainability, Vol. 18, Pages 12976: HNSW-DSTGT-NSGAII: A Digital Intelligence Framework for Sustainable and Resilient Multi-Objective Routing in Power Material Logistics",
+      "description": "Daily material dispatching in power systems entails complex and interdependent operations involving data-driven decision-making, logistics coordination, and warehouse management. Existing studies on intelligent IoT applications have primarily focused on static electrical-material management or isolated dynamic dispatching strategies, with limited attention to integrated spatio-temporal circulation design that supports sustainability, resilience, and operational integration. This limitation constrains adaptive and resource-efficient material allocation. To address this gap, this study proposes HNSW-DSTGT-NSGAII, a digital intelligence framework for sustainable and disruption-responsive routing in power material logistics. Logistics data are encoded and retrieved using a Hierarchical Navigable Small World (HNSW)-based Approximate Nearest-Neighbor (ANN) indexing mechanism for efficient high-dimensional search of dynamic logistics states. The framework further incorporates a Dynamic Spatio-Temporal Graph Transformer (DSTGT) designed to capture evolving dependencies among vehicles, warehouses, transfer stations, road segments, and emergency demand points affected by disruptions. These representations support the generation of nondominated route alternatives using the Non-dominated Sorting Genetic Algorithm II (NSGA-II) across delivery time, transportation cost, route reliability, emergency priority, and estimated carbon emissions. Technique for Order Preference by Similarity to Ideal Solution (TOPSIS)-based ranking is then applied for final route selection. Sustainability performance is assessed using route length and relative model-based fuel-consumption and carbon-emission indices under identical vehicle, payload, fuel type, fuel-consumption-rate, and emission-factor assumptions. The relative indices are derived from route-length differences without requiring numerical values for the fuel-consumption rate or emission factor. Comparative experiments show that the HNSW-DSTGT predictive configuration reduces MAE, MAPE, and RMSE by an average of 13.21% relative to HNSW-GAT and HNSW-GraphSAGE across single-target and multi-target settings, using an unweighted mean of 12 baseline\u2013scenario\u2013metric comparisons. The complete framework also produces a mean route length of 177.5 km compared with 181.4 km for the HNSW-DSTGT ablation configuration. The resulting 2.15% reduction in mean route length represents a point estimate, whose statistical significance cannot be established from the available analysis. Under the constant-factor assumptions, the corresponding reductions of 2.15% in estimated fuel consumption and carbon emissions represent model-based point estimates derived from the route-length difference, rather than directly measured or independently quantified environmental savings. Collectively, these outcomes demonstrate favorable predictive performance, favorable outcomes for the selected routes in the evaluated configurations, and model-based sustainability performance at the configuration and framework levels under the investigated experimental conditions. The independent contributions of the carbon-emissions objective and dynamic graph modeling are not isolated by the current experimental design. Overall, the framework provides a digitally intelligent and operationally integrated approach for sustainable power-material logistics, with potential to support disruption-responsive routing; quantitative resilience performance remains to be established through matched disruption experiments.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "supply chain resilience",
+        "digital intelligence",
+        "multi-objective route optimization",
+        "sustainable power material logistics",
+        "dynamic spatio-temporal graph transformer"
+      ],
+      "creator": [
+        "ibrahim mutambik"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "environment",
+        "business"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-18 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-18 09:33:38",
+      "image_url": "https://mdpi-res.com/img/journals/sustainability-logo-social.png?3798e4e58c765aed",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.92,
+        "neutral": 6.22,
+        "positive": 92.86
+      },
+      "ai_tag": [
+        "energy",
+        "renewable energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "6e8c1d7953f77a101b62834def2eb2a3",
+      "link": "https://thebradentontimes.com/stories/manatee-county-commission-notes-lwv-manatee-county,223531",
+      "title": "Manatee County Commission Notes: 12/15/25",
+      "description": "The League of Women Voters of Manatee County Government Committee observes Manatee County Commission meetings for items of interest to citizens and the League, and notes adherence to, or nonadherence ...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news"
+      ],
+      "creator": [
+        "lwv manatee county"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 20:38:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 20:47:32",
+      "image_url": "https://zeta.creativecirclecdn.com/bradenton/large/20230812-055849-County%20Admin%20Building.jpg",
+      "video_url": null,
+      "source_id": "thebradentontimes",
+      "source_name": "The Bradenton Times",
+      "source_priority": 2673448,
+      "source_url": "https://www.thebradentontimes.com",
+      "source_icon": null,
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.91,
+        "neutral": 92.68,
+        "positive": 6.41
+      },
+      "ai_tag": [
+        "politics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "cbc05125894ee8a4284ab3c7de6c74b5",
+      "link": "https://www.theadvertiser.com/story/news/local/acadiana/2026/12/17/i49-lafayette-connector-public-comment-deadline/93268489007/",
+      "title": "Lafayette residents have days left to weigh in on I-49 Connector",
+      "description": "Lafayette residents have until Dec. 22 to submit feedback on the proposed I-49 Connector. Here's what to know and how to make your voice heard.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "the daily advertiser"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 20:37:42",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 21:00:36",
+      "image_url": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/16/PLAL/93268706007-89826635007-aniinterstate-49.jpg",
+      "video_url": null,
+      "source_id": "theadvertiser",
+      "source_name": "The Daily Advertiser",
+      "source_priority": 2577,
+      "source_url": "https://www.theadvertiser.com",
+      "source_icon": "https://i.newsdata.io/theadvertiser.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.84,
+        "neutral": 98.54,
+        "positive": 0.62
+      },
+      "ai_tag": [
+        "telecom",
+        "supply chain and logistics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c8e26150c76fdadfa507000e864482b7",
+      "link": "https://www.dailypost.vu/news/two-years-on-port-vila-is-still-waiting-for-its-full-rebuild-after-quake/article_ecd493f3-1439-52da-9721-5ba58a65842b.html",
+      "title": "Two years on, Port Vila is still waiting for its full rebuild after quake",
+      "description": "Two years after a powerful earthquake struck Port Vila, Vanuatu has moved out of the immediate emergency phase but is still waiting to begin much of the physical rebuilding of its capital.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "local_news",
+        "news"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "vanuatu"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 20:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 22:52:10",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/dailypost.vu/content/tncms/assets/v3/editorial/a/61/a61dbabb-58c1-5d79-94de-f10f501efdb5/6b24534c2df88.image.png?resize=300%2C237",
+      "video_url": null,
+      "source_id": "dailypost_vu",
+      "source_name": "Dailypost Vu",
+      "source_priority": 1501770,
+      "source_url": "https://www.dailypost.vu",
+      "source_icon": "https://i.newsdata.io/dailypost_vu.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 10.01,
+        "neutral": 88.5,
+        "positive": 1.49
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "913def76ec78f6cdf2bfc1358442562b",
+      "link": "https://www.toacorn.com/articles/supervisors-seek-disaster-aid-as-recovery-costs-mount/",
+      "title": "Supervisors seek disaster aid as recovery costs mount",
+      "description": "Ventura County\u2019s December storm caused more than $700 million in preliminary agricultural losses, damaged public infrastructure by more than $100 million and left thousands of acres of farmland underwater, creating a staggering recovery effort that could stretch for months. The Board of Supervisors unanimously ratified a local emergency declaration Dec. 15, allowing the county to pursue state and federal disaster [\u2026] The post Supervisors seek disaster aid as recovery costs mount first appeared on Thousand Oaks Acorn.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news"
+      ],
+      "creator": [
+        "to acorn staff"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 20:02:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 20:14:19",
+      "image_url": "https://www.toacorn.com/wp-content/uploads/images/2026-12-18/4p1-150x150.jpg",
+      "video_url": null,
+      "source_id": "toacorn",
+      "source_name": "Thousand Oaks Acorn",
+      "source_priority": 784582,
+      "source_url": "http://toacorn.com",
+      "source_icon": "https://i.newsdata.io/toacorn.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 95.18,
+        "neutral": 4.15,
+        "positive": 0.67
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "d0612e08fb4d2300dd51399e7947fc5c",
+      "link": "https://medicalxpress.com/news/2026-12-lifesaving-health-workers-people-dont.html",
+      "title": "Three lifesaving things public health workers do that most people don't know about",
+      "description": "When public health workers do their jobs well, their work often goes unnoticed. But that can be a double-edged sword\u2014if people forget what is being done to keep them healthy, they may also not realize how important that work is. We asked several scholars to tell us about aspects of public health work that most people know nothing about but that are vital to keeping communities healthy.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "sangeeta saxena"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "health"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 20:00:06",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 20:04:53",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/iron-fortified-rice.jpg",
+      "video_url": null,
+      "source_id": "medicalxpress",
+      "source_name": "Medical Xpress",
+      "source_priority": 43634,
+      "source_url": "https://medicalxpress.com",
+      "source_icon": "https://i.newsdata.io/medicalxpress.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.18,
+        "neutral": 62.41,
+        "positive": 36.41
+      },
+      "ai_tag": [
+        "pharma and healthcare",
+        "health and fitness"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "08823342e0bb666c788ee44b228a9b27",
+      "link": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+      "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+      "description": "Olivia Rodrigo, Bad Bunny and Billie Eilish spoke out on ICE while Macklemore emerged as the year\u2019s unlikely comrade One of the most talked-about moments at the 2026 Grammys came when Billie Eilish accepted her award for song of the year. \u201cI honestly don\u2019t feel like I need to say anything but: no one is illegal on stolen land,\u201d she said, reciting a slogan that had been shouted at anti-ICE demonstrations across the US in the months leading up to the ceremony. \u201cI feel like we just need to keep fighting and speaking up and protesting,\u201d she said. \u201cOur voices really do matter.\u201d The ability of celebrities to bring about concrete political change is up for debate (unless, perhaps, your name is Taylor Swift). But this year, countless musicians found issues such as the Trump administration\u2019s inhumane and fatal immigration crackdown, its attacks on civil rights and liberties, and the killings of Palestinians in Gaza impossible to ignore. Continue reading...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "music",
+        "abdul el-sayed",
+        "us immigration",
+        "bad bunny",
+        "us politics",
+        "activism",
+        "world news",
+        "olivia rodrigo",
+        "ice (us immigration and customs enforcement)",
+        "trump administration",
+        "us news",
+        "pop and rock",
+        "israel-gaza war",
+        "macklemore",
+        "billie eilish",
+        "gaza",
+        "culture",
+        "ed sheeran",
+        "chappell roan"
+      ],
+      "creator": [
+        "jason lamphier"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "entertainment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 17:20:39",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 17:31:12",
+      "image_url": "https://i.guim.co.uk/img/media/a8d78751b33a704c2093b863736c8bc998965f52/116_0_3557_2845/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b9c314c18f368ec9a2b4e22daa65469b",
+      "video_url": null,
+      "source_id": "theguardian",
+      "source_name": "The Guardian",
+      "source_priority": 106,
+      "source_url": "https://www.theguardian.com",
+      "source_icon": "https://i.newsdata.io/theguardian.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.3,
+        "neutral": 92.35,
+        "positive": 3.35
+      },
+      "ai_tag": [
+        "celebrity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "56a5a9457ecdfda2114bcff844b0a9cb",
+      "link": "https://www.thepost.co.nz/nz-news/361135849/high-costs-slow-hangar-uptake-hood-aerodrome-bill-heads-toward-1m-ratepayers",
+      "title": "High costs, slow hangar uptake: Hood Aerodrome bill heads toward $1m",
+      "description": "Masterton ratepayers are on track to subsidise Hood Aerodrome to the tune of $1 million a year by 2027/28, a near eightfold increase from the $115,776 required a decade earlier.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "lucy cooper"
+      ],
+      "language": "english",
+      "country": [
+        "new zealand"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 15:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 15:07:41",
+      "image_url": "https://www.thepost.co.nz/media/images/9Tzi8ywRz924XE3uHaD6DZ3Ef+IdbOiYlvIROR5vlqUSeZYZbm+SU0zjMnNqDfql8Yk4r+Ht43oxrl86VwI5IF7k1TZFVP%2FGWCLS2aI+JHE6KLwK%2FUWMIO0r2N5OD7ogJQtMSGbaPv0Jeoyv6Yb2sP9TWVm0im5lruWyVU0f%2FUzjSXgNIlX9EpLgZjKtdtLgEsBKrZQBqQPOOhqJ8nWzkoTckPDjyyIv25xsA+A9rwHvfCvDf1kV3FKrNGCtRyjvN17qS5Cz8w55NnF10KHonEg0vVaj4cg9AWkuYeXopP2OpfKtUSUk1HXa6qv1knVuuHCuksMEgnkAPRvlFIE13%2FUvivSNv5%2FeQIskDKf1N0TO8brg0gi8M3eelVh8cn9%2Fe5UanD%2FlpiPdSNJn+JbQ3i45DzVVFkolxcV8BuMUzWgpM+XJi8BTAxSnkJBLwXjt6uMZEr+jM6IEL3EPM819BULX8IcCFaUrFxN6RxOOrZMJQp6HIBAw5tMsVQr5NjFaxB4+3X8bhPJLvhzS3yG5kw==",
+      "video_url": null,
+      "source_id": "thepost_nz",
+      "source_name": "The Post",
+      "source_priority": 125921,
+      "source_url": "https://www.thepost.co.nz",
+      "source_icon": "https://i.newsdata.io/thepost_nz.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 65.66,
+        "neutral": 31.02,
+        "positive": 3.32
+      },
+      "ai_tag": [
+        "financial markets",
+        "economy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "1cbe10c6c126c908530c27c3ec66b379",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/17/shigeru-ban-cardboard-tube-pompidou-metz-schools-shelters",
+      "title": "Pass the square loo roll! How Shigeru Ban fixed the planet \u2013 with cardboard tube schools, shelters, cathedrals and more",
+      "description": "As a retrospective opens in one of his most striking buildings, the great architect talks about the endless possibilities of paper \u2013 and how his mega-rich clients finance his disaster zone innovations Imagine a world where you sit on a cardboard tube chair, at a cardboard tube table, while admiring a model of a cardboard tube dome, beneath the light of a cardboard tube floor lamp, before depositing your trash in, you guessed it, a cardboard tube bin. You can see this and more at the Pompidou-Metz in France, where Shigeru Ban: Building a Better World has just opened. So does Ban \u2013 the Japanese architect responsible for curating and designing this retrospective of his career, in a building he also co-designed with Jean de Gastines \u2013 ever get sick of being typecast as the cardboard tube guy? \u201cNo,\u201d he says with an affable grin. \u201cI am very happy about that. Paper tubes are very practical and very inexpensive. We can use them for so many things.\u201d Continue reading...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "waste",
+        "recycling",
+        "architecture",
+        "culture",
+        "art and design"
+      ],
+      "creator": [
+        "oliver wainwright"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "lifestyle",
+        "top",
+        "tourism"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-17 14:43:03",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-17 15:00:16",
+      "image_url": "https://i.guim.co.uk/img/media/3c4cc5087b8d08a58e5a9f0c6263ef1583ef3157/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=1c5e6f6ea486608e551bdb1cb441933d",
+      "video_url": null,
+      "source_id": "theguardiantheguardian",
+      "source_name": "Theguardiantheguardian",
+      "source_priority": 184,
+      "source_url": "https://www.theguardian.com/theguardian",
+      "source_icon": "https://i.newsdata.io/theguardiantheguardian.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.07,
+        "neutral": 5.52,
+        "positive": 93.41
+      },
+      "ai_tag": [
+        "awards and recognitions",
+        "tourism"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1797518583314595068"
+}

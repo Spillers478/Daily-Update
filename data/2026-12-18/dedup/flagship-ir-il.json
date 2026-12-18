@@ -1,0 +1,63 @@
+{
+  "groups": {
+    "https://activistpost.com/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/": "a",
+    "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/": "b",
+    "https://www.commondreams.org/news/iranian-civilians": "c",
+    "https://msmagazine.com/2026/12/17/international-human-rights-day-at-evin-prison-an-update-from-iranian-political-prisoner-reza-khandan/": "d",
+    "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks": "e",
+    "https://punchng.com/eisenkot-to-hold-first-meeting-with-trump-on-tuesday-in-us/": "f",
+    "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o": "g",
+    "https://peoplesreview.com.np/2026/12/17/a-new-chapter-for-israel-the-middle-east-eisenkot-ousts-netanyahu-as-prime-minister/": "h",
+    "https://www.hurriyetdailynews.com/iran-demands-compensation-from-5-arab-countries-230681": "i",
+    "https://biztoc.com/x/1b96ebb74ebb1a1a": "j",
+    "https://www.business-standard.com/world-news/israeli-shelling-kills-4-un-peacekeepers-in-syria-indian-soldiers-safe-126121601716_1.html": "k",
+    "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/": "k",
+    "https://www.israelnationalnews.com/flashes/700644": "k",
+    "https://www.thejournal.ie/un-peacekeepers-killed-syria-nepalese-nepal-undof-7261306-Dec2026/": "k",
+    "https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/": "l",
+    "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers": "k",
+    "https://www.israelnationalnews.com/flashes/700599": "m",
+    "https://fijionenews.com.fj/fijian-peacekeepers-safe-after-deadly-shelling-incident-in-syria/": "k",
+    "https://www.algemeiner.com/2026/12/17/israel-suspends-shelling-four-un-peacekeepers-killed-syria-us-peace-push/": "k",
+    "https://internationalmedianews.com/respect-sanctity-of-un-premises-india-condemns-israels-accidental-shelling-that-killed-nepali-peacekeepers-in-syria/": "k",
+    "https://www.bd24live.com/4-un-peacekeepers-killed-in-israeli-shelling-in-syria/": "k",
+    "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice": "n",
+    "https://abcnews.com/International/wireStory/israels-new-government-reversing-netanyahu-policies-hoping-ease-138996148": "o",
+    "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-crackdown-anti-government-protests-6720241": "p",
+    "https://www.newstribune.com/news/2026/dec/18/israels-anti-government-protests-turn-violent/": "p"
+  },
+  "contradictions": [
+    {
+      "group": "k",
+      "claim_type": "figures",
+      "summary": "Sources disagree on the number of peacekeepers killed and wounded in the Israeli shelling of the UN post.",
+      "sources": [
+        {
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/israeli-shelling-kills-4-un-peacekeepers-in-syria-indian-soldiers-safe-126121601716_1.html",
+          "says": "Four Nepali soldiers killed and 15 injured"
+        },
+        {
+          "source": "Rt-english.com",
+          "url": "https://rt-english.com/news/650256-israel-kills-un-peacekeepers-syria/",
+          "says": "At least four killed and ten wounded"
+        },
+        {
+          "source": "TheJournal.ie",
+          "url": "https://www.thejournal.ie/un-peacekeepers-killed-syria-nepalese-nepal-undof-7261306-Dec2026/",
+          "says": "Two UN peacekeepers killed"
+        },
+        {
+          "source": "International Media News",
+          "url": "https://internationalmedianews.com/respect-sanctity-of-un-premises-india-condemns-israels-accidental-shelling-that-killed-nepali-peacekeepers-in-syria/",
+          "says": "Three Nepali soldiers killed, 15 injured"
+        },
+        {
+          "source": "Bd24live",
+          "url": "https://www.bd24live.com/4-un-peacekeepers-killed-in-israeli-shelling-in-syria/",
+          "says": "Four killed and 12 injured"
+        }
+      ]
+    }
+  ]
+}
