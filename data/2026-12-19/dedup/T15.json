@@ -1,0 +1,37 @@
+{
+  "groups": {
+    "https://www.socialnews.xyz/2026/12/18/magnitude-7-2-earthquake-strikes-off-japans-hokkaido-megaquake-advisory-issued/": "a",
+    "https://hirunews.lk/english/508294/japan-warns-of-further-quake-risk-after-7-2-magnitude-tremor": "a",
+    "http://www.bernama.com/en/news.php?id=2649885": "a",
+    "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620": "a",
+    "https://qz.com/how-japan-measures-and-warns-about-earthquakes-what-to-know": "b",
+    "https://qz.com/japans-major-earthquakes-of-2026-in-order": "a",
+    "https://www.newsbreak.com/washoe-county-nv-daily-brief-375445501/5079134824617-wildfire-public-health-emergency-declaration-lifted-in-washoe": "c",
+    "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668": "d",
+    "https://english.khabarhub.com/2026/17/579743/": "e"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources give different magnitudes for the same Hokkaido earthquake: 7.2 in most reports, 7.4 in the Bernama/AP report.",
+      "sources": [
+        {
+          "source": "Social News Xyz",
+          "url": "https://www.socialnews.xyz/2026/12/18/magnitude-7-2-earthquake-strikes-off-japans-hokkaido-megaquake-advisory-issued/",
+          "says": "Magnitude 7.2 earthquake struck off eastern Hokkaido"
+        },
+        {
+          "source": "Abc",
+          "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
+          "says": "Magnitude-7.2 tremor off Hokkaido"
+        },
+        {
+          "source": "Bernama",
+          "url": "http://www.bernama.com/en/news.php?id=2649885",
+          "says": "Magnitude 7.4 quake struck near Hokkaido"
+        }
+      ]
+    }
+  ]
+}
