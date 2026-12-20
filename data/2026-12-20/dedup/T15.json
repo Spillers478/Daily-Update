@@ -1,0 +1,39 @@
+{
+  "groups": {
+    "https://www.gkseries.com/blog/relief-operations-humanitarian-assistance-mcqs/": "b",
+    "https://www.manilatimes.net/2026/12/20/world/asia-oceania/japan-warns-of-major-quake-after-magnitude-74-temblor/2494769": "a",
+    "https://www.mirror.co.uk/news/world-news/japan-megaquake-earthquake-tsunami-warning-37994955": "a",
+    "https://zambianobserver.com/japan-plans-largest-military-expansion-since-world-war-ii/": "a",
+    "https://www.breakingtravelnews.com/news/article/jamaica-whats-new-for-2027-and-beyond/": "c",
+    "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions": "a",
+    "https://beirutherald.com/japan-megaquake-advisory-7-4-earthquake-hokkaido/": "a",
+    "https://business-line.in/hokkaido-7-4-quake-182-municipalities-megaquake-alert/": "a",
+    "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador": "d",
+    "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21": "e",
+    "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people": "f"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources give different depths for the Hokkaido earthquake (about 40 km vs about 52 km).",
+      "sources": [
+        {
+          "source": "The Manila Times",
+          "url": "https://www.manilatimes.net/2026/12/20/world/asia-oceania/japan-warns-of-major-quake-after-magnitude-74-temblor/2494769",
+          "says": "The quake had a depth of 40 kilometers (25 miles)."
+        },
+        {
+          "source": "The Zambian Observer - The Zambian Observer - Late",
+          "url": "https://zambianobserver.com/japan-plans-largest-military-expansion-since-world-war-ii/",
+          "says": "The quake struck at a depth of around 40 km."
+        },
+        {
+          "source": "Gb News",
+          "url": "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions",
+          "says": "The quake occurred at a depth of around 52 km."
+        }
+      ]
+    }
+  ]
+}

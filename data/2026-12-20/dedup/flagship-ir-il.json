@@ -1,0 +1,75 @@
+{
+  "groups": {
+    "https://www.huffpost.com/entry/senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-reuters_n_6b26844ee4b01f37956b613d": "a",
+    "https://rt-english.com/news/650345-trump-israel-arms-sales/": "b",
+    "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us": "c",
+    "https://www.haaretz.com/middle-east-news/iraq/2026-12-19/ty-article/.premium/iran-backed-iraqi-militia-defies-prime-ministers-order-to-disarm/000001a2-8db7-de99-a1bb-8fffc4a30000": "d",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws": "e",
+    "https://energyskeptic.com/2026/how-to-improve-railroad-fuel-efficiency/": "f",
+    "https://m.economictimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms": "a",
+    "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups": "g",
+    "https://www.freemalaysiatoday.com/category/world/2026/12/19/ships-in-hormuz-hit-by-strikes-not-mines": "h",
+    "https://m.economictimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms": "h",
+    "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064": "i",
+    "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel": "b",
+    "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891": "b",
+    "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms": "b",
+    "https://worldisraelnews.com/watch-idf-airstrike-eliminates-two-hezbollah-terrorists-on-motorcycle/": "j",
+    "https://english.almanar.com.lb/article/164922/": "k",
+    "https://headtopics.com/news/israeli-strikes-kill-civilians-in-gaza-as-yemen-reels-from-90887267": "l",
+    "https://www.hrnww.com/?p=36356": "l",
+    "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761": "m",
+    "https://www.military.com/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon": "n",
+    "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc": "o",
+    "https://nypost.com/2026/12/19/world-news/gadi-eisenkot-not-seeking-regime-change-in-iran-say-israeli-officials/": "p",
+    "https://www.jpost.com/international/article-918708": "o",
+    "https://hirunews.lk/english/508468/dozens-injured-as-anti-government-protests-turn-violent-in-israel": "q",
+    "https://www.independent.co.uk/bulletin/news/israel-anti-government-protests-netanyahu-eisenkot-b3105815.html": "q"
+  },
+  "contradictions": [
+    {
+      "group": "b",
+      "claim_type": "figures",
+      "summary": "Sources give different dollar values for the US arms sales to Israel: about $7 billion versus $6 billion.",
+      "sources": [
+        {
+          "source": "Rt-english.com",
+          "url": "https://rt-english.com/news/650345-trump-israel-arms-sales/",
+          "says": "Nearly $7 billion in offensive weapons advanced to Israel"
+        },
+        {
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms",
+          "says": "Nearly $7 billion in arms sales cleared"
+        },
+        {
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+          "says": "Describes a $6 billion arms sale"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+          "says": "US approves $6 billion in arms sales to Israel"
+        }
+      ]
+    },
+    {
+      "group": "l",
+      "claim_type": "figures",
+      "summary": "Sources give different ages for the girl killed in the Maghazi camp airstrike.",
+      "sources": [
+        {
+          "source": "Headtopics",
+          "url": "https://headtopics.com/news/israeli-strikes-kill-civilians-in-gaza-as-yemen-reels-from-90887267",
+          "says": "A woman and a 15-year-old girl were killed"
+        },
+        {
+          "source": "Human Rights News Worldwide Hrnw News Agency",
+          "url": "https://www.hrnww.com/?p=36356",
+          "says": "A woman and her 14-year-old daughter were killed"
+        }
+      ]
+    }
+  ]
+}

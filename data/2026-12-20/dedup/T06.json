@@ -1,0 +1,46 @@
+{
+  "groups": {
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms": "a",
+    "https://www.irishtimes.com/world/europe/2026/12/19/police-arrest-hundreds-as-antigovernment-protests-erupt-across-france-amid-christmas-rush/": "b",
+    "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html": "b",
+    "https://www.israelnationalnews.com/flashes/700813": "c",
+    "https://www.israelnationalnews.com/news/438982": "c",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/anti-arab-riots-are-netanyahus-last-resort-to-topple-eisenkot/000001a2-85e8-d04e-adbf-c5fb12c40000": "d",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests": "e",
+    "https://www.israelnationalnews.com/flashes/700794": "f",
+    "https://www.israelnationalnews.com/news/438964": "f",
+    "https://economictimes.indiatimes.com/news/international/world-news/over-20-arrested-29-police-officers-injured-in-violent-tel-aviv-protests/articleshow/136887999.cms": "g",
+    "https://www.lokmattimes.com/international/tel-aviv-over-20-arrested-and-29-police-officers-injured-in-violent-riots-a001-w01/": "g",
+    "https://www.thevibes.com/articles/world/130966/six-police-officers-injured-as-anti-government-protests-turn-violent-in-tel-aviv": "g",
+    "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o": "g",
+    "https://kathmandupost.com/world/2026/12/20/hundreds-arrested-as-anti-government-protests-spread-across-france": "b",
+    "https://www.odt.co.nz/news/world/hundreds-arrested-in-latest-wave-of-anti-government-protests-in-france-jbtmpqx9": "b",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france": "b",
+    "https://japantoday.com/category/world/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush": "b",
+    "https://www.americanthinker.com/articles/2026/12/western-nations-are-headed-for-civil-war/": "h"
+  },
+  "contradictions": [
+    {
+      "group": "g",
+      "claim_type": "figures",
+      "summary": "Sources give different counts of police officers injured in the Tel Aviv riots (29 vs. six).",
+      "sources": [
+        {
+          "source": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/over-20-arrested-29-police-officers-injured-in-violent-tel-aviv-protests/articleshow/136887999.cms",
+          "says": "29 police officers were injured and over 20 people arrested"
+        },
+        {
+          "source": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/international/tel-aviv-over-20-arrested-and-29-police-officers-injured-in-violent-riots-a001-w01/",
+          "says": "More than 20 arrested and 29 police officers injured"
+        },
+        {
+          "source": "The Vibes",
+          "url": "https://www.thevibes.com/articles/world/130966/six-police-officers-injured-as-anti-government-protests-turn-violent-in-tel-aviv",
+          "says": "Six police officers were injured as protests turned violent"
+        }
+      ]
+    }
+  ]
+}
