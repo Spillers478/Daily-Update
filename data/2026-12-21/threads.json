@@ -46,7 +46,7 @@
   },
   "flagship-ir-il": {
    "home": [
-    "th-f6dc2ce2",
+    "th-f7ed1bfa",
     "th-a480ca34",
     "th-e26dfe30",
     "th-4eddfab6",
@@ -57,7 +57,6 @@
     "th-53431bde",
     "th-c644291b",
     "th-1e53535e",
-    "th-29cb38b9",
     "th-c69c5267",
     "th-ab3b756c",
     "th-89add083",
@@ -103,9 +102,9 @@
   },
   "T02": {
    "home": [
+    "th-29cb38b9",
     "th-2a14efe3",
     "th-259faade",
-    "th-fff628a4",
     "th-d6a01e0d"
    ],
    "linked": []
@@ -135,9 +134,10 @@
   },
   "T06": {
    "home": [
-    "th-f7ed1bfa"
+    "th-760af8d1"
    ],
    "linked": [
+    "th-f7ed1bfa",
     "th-11eaf8ba"
    ]
   },
@@ -210,6 +210,7 @@
    "home": [
     "th-fba05610",
     "th-18131450",
+    "th-fff628a4",
     "th-e8cfe6f5",
     "th-a23905c2",
     "th-a5cdb8c5"
@@ -222,7 +223,7 @@
   },
   "T16": {
    "home": [
-    "th-6f184812",
+    "th-e3d5dd41",
     "th-0c487e07",
     "th-6a949f86",
     "th-5906cdaa",
@@ -417,12 +418,13 @@
    "related": []
   },
   {
-   "id": "th-f6dc2ce2",
+   "id": "th-f7ed1bfa",
    "home": "flagship-ir-il",
    "topics": {
-    "flagship-ir-il": 6
+    "flagship-ir-il": 6,
+    "T06": 4
    },
-   "n_articles": 6,
+   "n_articles": 10,
    "lead_url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
    "lead_title": "Israel PM vows no 'surrender' after violent anti-government protests",
    "lead_source": "CNA",
@@ -462,6 +464,39 @@
      "origin": "bbc.com"
     },
     {
+     "topic": "T06",
+     "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+     "title": "Police arrest hundreds as anti-government protests erupt across France",
+     "description": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+     "source": "CNBC",
+     "publishedAt": "2026-12-19T23:05:22Z",
+     "domain": "cnbc.com",
+     "category": "wire_primary",
+     "origin": "cnbc.com"
+    },
+    {
+     "topic": "T06",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france",
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "description": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+     "source": "Al Jazeera English",
+     "publishedAt": "2026-12-19T21:53:46Z",
+     "domain": "aljazeera.com",
+     "category": "wire_primary",
+     "origin": "aljazeera.com"
+    },
+    {
+     "topic": "T06",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/19/police-arrest-hundreds-as-antigovernment-protests-erupt-across-france-amid-christmas-rush/",
+     "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+     "description": "73,000 people took to the streets, including 5,500 in Paris, with 70,000 police deployed",
+     "source": "The Irish Times",
+     "publishedAt": "2026-12-19T11:00:41Z",
+     "domain": "irishtimes.com",
+     "category": "wire_primary",
+     "origin": "irishtimes.com"
+    },
+    {
      "topic": "flagship-ir-il",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/israeli-pm-vows-no-surrender-after-violent-anti-government-protests",
      "title": "Israeli PM vows no \u2018surrender\u2019 after violent anti-government protests",
@@ -484,6 +519,17 @@
      "origin": "tbsnews.net"
     },
     {
+     "topic": "T06",
+     "url": "https://india.shafaqna.com/EN/france-begins-restoring-streets-after-violent-anti-government-protests/",
+     "title": "France Begins Restoring Streets After Violent Anti-Government Protests",
+     "description": "Shafaqna India: Paris and cities across France staged a new cleanup on Sunday after the latest nationwide cost-of-living protests descended into clashes with police with more than 660 people arrested. Store owners also bemoaned the financial fallout from weeks of rallies that they said cut the numbe",
+     "source": "India News (news Reader)",
+     "publishedAt": "",
+     "domain": "shafaqna.com",
+     "category": "unclassified",
+     "origin": "shafaqna.com"
+    },
+    {
      "topic": "flagship-ir-il",
      "url": "https://www.yahoo.com/news/politics/articles/israel-pm-vows-no-surrender-083412313.html",
      "title": "Israel's new prime minister vows not to surrender after violent anti-government protests",
@@ -496,11 +542,11 @@
     }
    ],
    "contradictions": [],
-   "score": 80.2,
-   "n_independent": 5,
+   "score": 82.6,
+   "n_independent": 9,
    "best_tier_weight": 1.0,
    "components": {
-    "corroboration": 0.921,
+    "corroboration": 1.0,
     "quality": 1.0,
     "recency": 0.743,
     "escalation": 0.539,
@@ -510,8 +556,7 @@
    "rank": 2,
    "top_rank": 2,
    "related": [
-    "th-a480ca34",
-    "th-f7ed1bfa"
+    "th-a480ca34"
    ]
   },
   {
@@ -929,8 +974,8 @@
    "id": "th-e3408669",
    "home": "T01",
    "topics": {
-    "T01": 3,
-    "T10": 3
+    "T01": 4,
+    "T10": 2
    },
    "n_articles": 6,
    "lead_url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
@@ -983,7 +1028,7 @@
      "origin": "thehindubusinessline.com"
     },
     {
-     "topic": "T10",
+     "topic": "T01",
      "url": "https://www.zerohedge.com/geopolitical/trump-meet-kim-jong-un-sometime-next-year-says-us-troops-could-exit-korea",
      "title": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea",
      "description": "Trump To Meet Kim Jong-Un 'Sometime Next Year' - Says US Troops Could Exit Korea\n\n To the surprises of many, President Trump announced Friday that he expects to meet North Korean leader Kim Jong Un next year, though Pyongyang has not confirmed or reciprocated\u2026",
@@ -1095,6 +1140,90 @@
    "related": []
   },
   {
+   "id": "th-e3d5dd41",
+   "home": "T16",
+   "topics": {
+    "T16": 5
+   },
+   "n_articles": 5,
+   "lead_url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
+   "lead_title": "Vance fights through jeers to give populist speech at Turning Point convention",
+   "lead_source": "The Irish Times",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "T16",
+     "url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
+     "title": "Vance fights through jeers to give populist speech at Turning Point convention",
+     "description": "Reaction leads to doubts about viability of US vice president\u2019s likely bid to succeed Donald Trump",
+     "source": "The Irish Times",
+     "publishedAt": "2026-12-20T10:42:14Z",
+     "domain": "irishtimes.com",
+     "category": "wire_primary",
+     "origin": "irishtimes.com"
+    },
+    {
+     "topic": "T16",
+     "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
+     "title": "JD Vance heckled during speech at conservative conference",
+     "description": "US Vice-President JD Vance was booed and heckled during a speech in which he outlined a populist vision that could position him as heir to Donald Trump's movement.",
+     "source": "RTE",
+     "publishedAt": "2026-12-20T09:27:09Z",
+     "domain": "rte.ie",
+     "category": "wire_primary",
+     "origin": "rte.ie"
+    },
+    {
+     "topic": "T16",
+     "url": "https://www.yahoo.com/news/articles/vance-tests-2028-message-young-110446795.html",
+     "title": "Vance hears jeers and gets heckled at Turning Point USA event",
+     "description": "By Nathan Layne and Gram Slattery PHOENIX, Dec 19 (Reuters) - Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party\u2026",
+     "source": "Yahoo Entertainment",
+     "publishedAt": "2026-12-20T01:44:13Z",
+     "domain": "yahoo.com",
+     "category": "wire_primary",
+     "origin": "wire:reuters"
+    },
+    {
+     "topic": "T16",
+     "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+     "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+     "description": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
+     "source": "Fox News",
+     "publishedAt": "2026-12-19T22:32:26Z",
+     "domain": "foxnews.com",
+     "category": "wire_primary",
+     "origin": "foxnews.com"
+    },
+    {
+     "topic": "T16",
+     "url": "https://www.thejournal.ie/jd-vance-booed-at-americafest-7264858-Dec2026/",
+     "title": "JD Vance booed and heckled during speech at conservative conference",
+     "description": "Vance\u2019s appearance at the AmericaFest conference came as the party struggles to recover from a defeat in the US midterms.",
+     "source": "TheJournal.ie",
+     "publishedAt": "2026-12-20T11:20:41Z",
+     "domain": "thejournal.ie",
+     "category": "established",
+     "origin": "thejournal.ie"
+    }
+   ],
+   "contradictions": [],
+   "score": 71.2,
+   "n_independent": 5,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.921,
+    "quality": 1.0,
+    "recency": 0.806,
+    "escalation": 0.221,
+    "severity": 0.6
+   },
+   "latest": "2026-12-20T11:20:41+00:00",
+   "rank": 10,
+   "top_rank": null,
+   "related": []
+  },
+  {
    "id": "th-984e92b4",
    "home": "T05",
    "topics": {
@@ -1142,7 +1271,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T15:29:28+00:00",
-   "rank": 10,
+   "rank": 11,
    "top_rank": null,
    "related": []
   },
@@ -1216,79 +1345,6 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T11:57:49+00:00",
-   "rank": 11,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-6f184812",
-   "home": "T16",
-   "topics": {
-    "T16": 4
-   },
-   "n_articles": 4,
-   "lead_url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
-   "lead_title": "Vance fights through jeers to give populist speech at Turning Point convention",
-   "lead_source": "The Irish Times",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "T16",
-     "url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
-     "title": "Vance fights through jeers to give populist speech at Turning Point convention",
-     "description": "Reaction leads to doubts about viability of US vice president\u2019s likely bid to succeed Donald Trump",
-     "source": "The Irish Times",
-     "publishedAt": "2026-12-20T10:42:14Z",
-     "domain": "irishtimes.com",
-     "category": "wire_primary",
-     "origin": "irishtimes.com"
-    },
-    {
-     "topic": "T16",
-     "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
-     "title": "JD Vance heckled during speech at conservative conference",
-     "description": "US Vice-President JD Vance was booed and heckled during a speech in which he outlined a populist vision that could position him as heir to Donald Trump's movement.",
-     "source": "RTE",
-     "publishedAt": "2026-12-20T09:27:09Z",
-     "domain": "rte.ie",
-     "category": "wire_primary",
-     "origin": "rte.ie"
-    },
-    {
-     "topic": "T16",
-     "url": "https://www.yahoo.com/news/articles/vance-tests-2028-message-young-110446795.html",
-     "title": "Vance hears jeers and gets heckled at Turning Point USA event",
-     "description": "By Nathan Layne and Gram Slattery PHOENIX, Dec 19 (Reuters) - Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party\u2026",
-     "source": "Yahoo Entertainment",
-     "publishedAt": "2026-12-20T01:44:13Z",
-     "domain": "yahoo.com",
-     "category": "wire_primary",
-     "origin": "wire:reuters"
-    },
-    {
-     "topic": "T16",
-     "url": "https://www.thejournal.ie/jd-vance-booed-at-americafest-7264858-Dec2026/",
-     "title": "JD Vance booed and heckled during speech at conservative conference",
-     "description": "Vance\u2019s appearance at the AmericaFest conference came as the party struggles to recover from a defeat in the US midterms.",
-     "source": "TheJournal.ie",
-     "publishedAt": "2026-12-20T11:20:41Z",
-     "domain": "thejournal.ie",
-     "category": "established",
-     "origin": "thejournal.ie"
-    }
-   ],
-   "contradictions": [],
-   "score": 68.4,
-   "n_independent": 4,
-   "best_tier_weight": 1.0,
-   "components": {
-    "corroboration": 0.827,
-    "quality": 1.0,
-    "recency": 0.806,
-    "escalation": 0.221,
-    "severity": 0.6
-   },
-   "latest": "2026-12-20T11:20:41+00:00",
    "rank": 12,
    "top_rank": null,
    "related": []
@@ -1447,90 +1503,6 @@
    "related": []
   },
   {
-   "id": "th-f7ed1bfa",
-   "home": "T06",
-   "topics": {
-    "T06": 5
-   },
-   "n_articles": 5,
-   "lead_url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-   "lead_title": "Police arrest hundreds as anti-government protests erupt across France",
-   "lead_source": "CNBC",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "T06",
-     "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-     "title": "Police arrest hundreds as anti-government protests erupt across France",
-     "description": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
-     "source": "CNBC",
-     "publishedAt": "2026-12-19T23:05:22Z",
-     "domain": "cnbc.com",
-     "category": "wire_primary",
-     "origin": "cnbc.com"
-    },
-    {
-     "topic": "T06",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france",
-     "title": "Police fire tear gas as anti-government protests sweep France",
-     "description": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-     "source": "Al Jazeera English",
-     "publishedAt": "2026-12-19T21:53:46Z",
-     "domain": "aljazeera.com",
-     "category": "wire_primary",
-     "origin": "aljazeera.com"
-    },
-    {
-     "topic": "T06",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/19/police-arrest-hundreds-as-antigovernment-protests-erupt-across-france-amid-christmas-rush/",
-     "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-     "description": "73,000 people took to the streets, including 5,500 in Paris, with 70,000 police deployed",
-     "source": "The Irish Times",
-     "publishedAt": "2026-12-19T11:00:41Z",
-     "domain": "irishtimes.com",
-     "category": "wire_primary",
-     "origin": "irishtimes.com"
-    },
-    {
-     "topic": "T06",
-     "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html",
-     "title": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
-     "description": "France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron.",
-     "source": "Dailymail.com",
-     "publishedAt": "2026-12-19T09:20:08Z",
-     "domain": "dailymail.com",
-     "category": "established",
-     "origin": "dailymail.com"
-    },
-    {
-     "topic": "T06",
-     "url": "https://india.shafaqna.com/EN/france-begins-restoring-streets-after-violent-anti-government-protests/",
-     "title": "France Begins Restoring Streets After Violent Anti-Government Protests",
-     "description": "Shafaqna India: Paris and cities across France staged a new cleanup on Sunday after the latest nationwide cost-of-living protests descended into clashes with police with more than 660 people arrested. Store owners also bemoaned the financial fallout from weeks of rallies that they said cut the numbe",
-     "source": "India News (news Reader)",
-     "publishedAt": "",
-     "domain": "shafaqna.com",
-     "category": "unclassified",
-     "origin": "shafaqna.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 66.2,
-   "n_independent": 5,
-   "best_tier_weight": 1.0,
-   "components": {
-    "corroboration": 0.921,
-    "quality": 1.0,
-    "recency": 0.503,
-    "escalation": 0.201,
-    "severity": 0.6
-   },
-   "latest": "2026-12-19T23:05:22+00:00",
-   "rank": 16,
-   "top_rank": null,
-   "related": []
-  },
-  {
    "id": "th-f526c11c",
    "home": "T04",
    "topics": {
@@ -1577,7 +1549,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T22:00:11+00:00",
-   "rank": 17,
+   "rank": 16,
    "top_rank": null,
    "related": []
   },
@@ -1628,7 +1600,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T16:20:53+00:00",
-   "rank": 18,
+   "rank": 17,
    "top_rank": null,
    "related": []
   },
@@ -1690,7 +1662,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 19,
+   "rank": 18,
    "top_rank": null,
    "related": []
   },
@@ -1752,7 +1724,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T08:39:27+00:00",
-   "rank": 20,
+   "rank": 19,
    "top_rank": null,
    "related": []
   },
@@ -1858,7 +1830,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-20T15:35:19+00:00",
-   "rank": 21,
+   "rank": 20,
    "top_rank": null,
    "related": []
   },
@@ -1920,7 +1892,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T14:32:30+00:00",
-   "rank": 22,
+   "rank": 21,
    "top_rank": null,
    "related": []
   },
@@ -1960,7 +1932,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T09:00:32+00:00",
-   "rank": 23,
+   "rank": 22,
    "top_rank": null,
    "related": []
   },
@@ -2000,7 +1972,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T12:27:30+00:00",
-   "rank": 24,
+   "rank": 23,
    "top_rank": null,
    "related": []
   },
@@ -2051,7 +2023,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T03:14:20+00:00",
-   "rank": 25,
+   "rank": 24,
    "top_rank": null,
    "related": []
   },
@@ -2102,7 +2074,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T16:23:15+00:00",
-   "rank": 26,
+   "rank": 25,
    "top_rank": null,
    "related": []
   },
@@ -2142,7 +2114,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T16:26:03+00:00",
-   "rank": 27,
+   "rank": 26,
    "top_rank": null,
    "related": []
   },
@@ -2182,7 +2154,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 28,
+   "rank": 27,
    "top_rank": null,
    "related": []
   },
@@ -2222,7 +2194,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-20T15:48:14+00:00",
-   "rank": 29,
+   "rank": 28,
    "top_rank": null,
    "related": []
   },
@@ -2262,7 +2234,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T16:21:09+00:00",
-   "rank": 30,
+   "rank": 29,
    "top_rank": null,
    "related": []
   },
@@ -2302,7 +2274,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 31,
+   "rank": 30,
    "top_rank": null,
    "related": []
   },
@@ -2342,7 +2314,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T13:00:00+00:00",
-   "rank": 32,
+   "rank": 31,
    "top_rank": null,
    "related": []
   },
@@ -2382,7 +2354,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T04:14:12+00:00",
-   "rank": 33,
+   "rank": 32,
    "top_rank": null,
    "related": []
   },
@@ -2444,7 +2416,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T22:25:05+00:00",
-   "rank": 34,
+   "rank": 33,
    "top_rank": null,
    "related": []
   },
@@ -2484,7 +2456,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 35,
+   "rank": 34,
    "top_rank": null,
    "related": []
   },
@@ -2524,7 +2496,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T09:00:00+00:00",
-   "rank": 36,
+   "rank": 35,
    "top_rank": null,
    "related": []
   },
@@ -2564,15 +2536,15 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T05:00:20+00:00",
-   "rank": 37,
+   "rank": 36,
    "top_rank": null,
    "related": []
   },
   {
    "id": "th-29cb38b9",
-   "home": "flagship-ir-il",
+   "home": "T02",
    "topics": {
-    "flagship-ir-il": 1
+    "T02": 1
    },
    "n_articles": 1,
    "lead_url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
@@ -2581,7 +2553,7 @@
    "bluf_eligible": true,
    "articles": [
     {
-     "topic": "flagship-ir-il",
+     "topic": "T02",
      "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
      "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people \u2018in need of everything\u2019",
      "description": "Pope Leo\u2019s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue to endure after more tha\u2026",
@@ -2604,7 +2576,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T13:17:43+00:00",
-   "rank": 38,
+   "rank": 37,
    "top_rank": null,
    "related": []
   },
@@ -2644,7 +2616,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T10:04:01+00:00",
-   "rank": 39,
+   "rank": 38,
    "top_rank": null,
    "related": []
   },
@@ -2684,7 +2656,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T12:46:41+00:00",
-   "rank": 40,
+   "rank": 39,
    "top_rank": null,
    "related": []
   },
@@ -2724,7 +2696,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T16:00:00+00:00",
-   "rank": 41,
+   "rank": 40,
    "top_rank": null,
    "related": []
   },
@@ -2764,7 +2736,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T12:08:06+00:00",
-   "rank": 42,
+   "rank": 41,
    "top_rank": null,
    "related": []
   },
@@ -2804,7 +2776,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T11:59:56+00:00",
-   "rank": 43,
+   "rank": 42,
    "top_rank": null,
    "related": []
   },
@@ -2844,7 +2816,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T10:01:03+00:00",
-   "rank": 44,
+   "rank": 43,
    "top_rank": null,
    "related": []
   },
@@ -2884,7 +2856,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 45,
+   "rank": 44,
    "top_rank": null,
    "related": []
   },
@@ -2924,7 +2896,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T23:44:32+00:00",
-   "rank": 46,
+   "rank": 45,
    "top_rank": null,
    "related": []
   },
@@ -2975,7 +2947,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T06:42:58+00:00",
-   "rank": 47,
+   "rank": 46,
    "top_rank": null,
    "related": []
   },
@@ -3026,7 +2998,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T15:50:41+00:00",
-   "rank": 48,
+   "rank": 47,
    "top_rank": null,
    "related": []
   },
@@ -3066,7 +3038,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T00:00:00+00:00",
-   "rank": 49,
+   "rank": 48,
    "top_rank": null,
    "related": []
   },
@@ -3106,7 +3078,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 50,
+   "rank": 49,
    "top_rank": null,
    "related": []
   },
@@ -3146,7 +3118,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T12:52:44+00:00",
-   "rank": 51,
+   "rank": 50,
    "top_rank": null,
    "related": []
   },
@@ -3186,7 +3158,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T16:25:19+00:00",
-   "rank": 52,
+   "rank": 51,
    "top_rank": null,
    "related": []
   },
@@ -3226,7 +3198,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T16:32:01+00:00",
-   "rank": 53,
+   "rank": 52,
    "top_rank": null,
    "related": []
   },
@@ -3266,7 +3238,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T00:54:25+00:00",
-   "rank": 54,
+   "rank": 53,
    "top_rank": null,
    "related": []
   },
@@ -3306,7 +3278,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-20T16:54:37+00:00",
-   "rank": 55,
+   "rank": 54,
    "top_rank": null,
    "related": []
   },
@@ -3346,7 +3318,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T16:05:00+00:00",
-   "rank": 56,
+   "rank": 55,
    "top_rank": null,
    "related": []
   },
@@ -3386,7 +3358,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 57,
+   "rank": 56,
    "top_rank": null,
    "related": []
   },
@@ -3426,7 +3398,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T14:23:10+00:00",
-   "rank": 58,
+   "rank": 57,
    "top_rank": null,
    "related": []
   },
@@ -3466,7 +3438,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 59,
+   "rank": 58,
    "top_rank": null,
    "related": []
   },
@@ -3518,7 +3490,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-20T14:43:16+00:00",
-   "rank": 60,
+   "rank": 59,
    "top_rank": null,
    "related": []
   },
@@ -3558,7 +3530,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T13:06:44+00:00",
-   "rank": 61,
+   "rank": 60,
    "top_rank": null,
    "related": []
   },
@@ -3598,7 +3570,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 62,
+   "rank": 61,
    "top_rank": null,
    "related": []
   },
@@ -3638,7 +3610,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 63,
+   "rank": 62,
    "top_rank": null,
    "related": []
   },
@@ -3678,7 +3650,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T16:49:00+00:00",
-   "rank": 64,
+   "rank": 63,
    "top_rank": null,
    "related": []
   },
@@ -3718,7 +3690,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-20T14:40:27+00:00",
-   "rank": 65,
+   "rank": 64,
    "top_rank": null,
    "related": []
   },
@@ -3758,7 +3730,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T11:16:02+00:00",
-   "rank": 66,
+   "rank": 65,
    "top_rank": null,
    "related": []
   },
@@ -3820,7 +3792,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 67,
+   "rank": 66,
    "top_rank": null,
    "related": []
   },
@@ -3860,47 +3832,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T09:31:54+00:00",
-   "rank": 68,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-fff628a4",
-   "home": "T02",
-   "topics": {
-    "T02": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
-   "lead_title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-   "lead_source": "DW (English)",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "T02",
-     "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
-     "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-     "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persists.",
-     "source": "DW (English)",
-     "publishedAt": "2026-12-19T12:34:00Z",
-     "domain": "dw.com",
-     "category": "wire_primary",
-     "origin": "dw.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 43.7,
-   "n_independent": 1,
-   "best_tier_weight": 1.0,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 1.0,
-    "recency": 0.335,
-    "escalation": 0.0,
-    "severity": 0.8
-   },
-   "latest": "2026-12-19T12:34:00+00:00",
-   "rank": 69,
+   "rank": 67,
    "top_rank": null,
    "related": []
   },
@@ -3940,7 +3872,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T08:40:20+00:00",
-   "rank": 70,
+   "rank": 68,
    "top_rank": null,
    "related": []
   },
@@ -3980,7 +3912,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T06:00:00+00:00",
-   "rank": 71,
+   "rank": 69,
    "top_rank": null,
    "related": []
   },
@@ -4020,7 +3952,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T18:41:02+00:00",
-   "rank": 72,
+   "rank": 70,
    "top_rank": null,
    "related": []
   },
@@ -4060,7 +3992,47 @@
     "severity": 0.6
    },
    "latest": "2026-12-20T11:12:23+00:00",
-   "rank": 73,
+   "rank": 71,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-fff628a4",
+   "home": "T13",
+   "topics": {
+    "T13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
+   "lead_title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+   "lead_source": "DW (English)",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "T13",
+     "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
+     "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+     "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persists.",
+     "source": "DW (English)",
+     "publishedAt": "2026-12-19T12:34:00Z",
+     "domain": "dw.com",
+     "category": "wire_primary",
+     "origin": "dw.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 41.7,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.335,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": "2026-12-19T12:34:00+00:00",
+   "rank": 72,
    "top_rank": null,
    "related": []
   },
@@ -4100,7 +4072,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T06:00:00+00:00",
-   "rank": 74,
+   "rank": 73,
    "top_rank": null,
    "related": []
   },
@@ -4140,7 +4112,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T01:40:36+00:00",
-   "rank": 75,
+   "rank": 74,
    "top_rank": null,
    "related": []
   },
@@ -4180,6 +4152,46 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T23:55:29+00:00",
+   "rank": 75,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-760af8d1",
+   "home": "T06",
+   "topics": {
+    "T06": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html",
+   "lead_title": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
+   "lead_source": "Dailymail.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "T06",
+     "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html",
+     "title": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
+     "description": "France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron.",
+     "source": "Dailymail.com",
+     "publishedAt": "2026-12-19T09:20:08Z",
+     "domain": "dailymail.com",
+     "category": "established",
+     "origin": "dailymail.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.296,
+    "escalation": 0.201,
+    "severity": 0.6
+   },
+   "latest": "2026-12-19T09:20:08+00:00",
    "rank": 76,
    "top_rank": null,
    "related": []

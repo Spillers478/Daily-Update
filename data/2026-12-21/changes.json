@@ -21,20 +21,20 @@
    "delta_sources": 11,
    "delta_escalation": 0.392
   },
-  "th-f6dc2ce2": {
+  "th-f7ed1bfa": {
    "status": "continuing",
    "days_seen": 8,
    "streak": 8,
    "first_seen": "2026-12-14",
-   "growing": false,
+   "growing": true,
    "prev": {
     "date": "2026-12-20",
     "id": "th-fdfde27d",
-    "sim": 0.764,
+    "sim": 0.742,
     "score": 83.3,
     "n_independent": 7
    },
-   "delta_sources": -2,
+   "delta_sources": 2,
    "delta_escalation": -0.339
   },
   "th-55621382": {
@@ -101,6 +101,14 @@
    "growing": false,
    "prev": null
   },
+  "th-e3d5dd41": {
+   "status": "new",
+   "days_seen": 1,
+   "streak": 1,
+   "first_seen": "2026-12-21",
+   "growing": false,
+   "prev": null
+  },
   "th-984e92b4": {
    "status": "continuing",
    "days_seen": 3,
@@ -133,14 +141,6 @@
    "delta_sources": 3,
    "delta_escalation": 0.0
   },
-  "th-6f184812": {
-   "status": "new",
-   "days_seen": 1,
-   "streak": 1,
-   "first_seen": "2026-12-21",
-   "growing": false,
-   "prev": null
-  },
   "th-4eddfab6": {
    "status": "new",
    "days_seen": 1,
@@ -172,22 +172,6 @@
    "first_seen": "2026-12-14",
    "growing": false,
    "prev": null
-  },
-  "th-f7ed1bfa": {
-   "status": "continuing",
-   "days_seen": 3,
-   "streak": 3,
-   "first_seen": "2026-12-19",
-   "growing": false,
-   "prev": {
-    "date": "2026-12-20",
-    "id": "th-73d05c52",
-    "sim": 0.904,
-    "score": 73.9,
-    "n_independent": 6
-   },
-   "delta_sources": -1,
-   "delta_escalation": 0.0
   },
   "th-f526c11c": {
    "status": "continuing",
@@ -717,22 +701,6 @@
    "growing": false,
    "prev": null
   },
-  "th-fff628a4": {
-   "status": "continuing",
-   "days_seen": 3,
-   "streak": 2,
-   "first_seen": "2026-12-17",
-   "growing": false,
-   "prev": {
-    "date": "2026-12-20",
-    "id": "th-fff628a4",
-    "sim": 0.859,
-    "score": 57.0,
-    "n_independent": 2
-   },
-   "delta_sources": -1,
-   "delta_escalation": 0.0
-  },
   "th-a3fad425": {
    "status": "new",
    "days_seen": 1,
@@ -773,6 +741,22 @@
    "growing": false,
    "prev": null
   },
+  "th-fff628a4": {
+   "status": "continuing",
+   "days_seen": 3,
+   "streak": 2,
+   "first_seen": "2026-12-17",
+   "growing": false,
+   "prev": {
+    "date": "2026-12-20",
+    "id": "th-fff628a4",
+    "sim": 0.859,
+    "score": 57.0,
+    "n_independent": 2
+   },
+   "delta_sources": -1,
+   "delta_escalation": 0.0
+  },
   "th-9a4edbed": {
    "status": "new",
    "days_seen": 1,
@@ -804,6 +788,22 @@
    "first_seen": "2026-12-21",
    "growing": false,
    "prev": null
+  },
+  "th-760af8d1": {
+   "status": "continuing",
+   "days_seen": 4,
+   "streak": 4,
+   "first_seen": "2026-12-18",
+   "growing": false,
+   "prev": {
+    "date": "2026-12-20",
+    "id": "th-73d05c52",
+    "sim": 0.434,
+    "score": 73.9,
+    "n_independent": 6
+   },
+   "delta_sources": -5,
+   "delta_escalation": 0.0
   },
   "th-1faf8540": {
    "status": "new",
@@ -1320,9 +1320,9 @@
   },
   "flagship-ir-il": {
    "arrow": "flat",
-   "today": 15.84,
+   "today": 15.35,
    "baseline": 15.0,
-   "threads_today": 31,
+   "threads_today": 30,
    "baseline_days": 7
   },
   "T15": {
@@ -1341,7 +1341,7 @@
   },
   "T02": {
    "arrow": "flat",
-   "today": 1.78,
+   "today": 1.86,
    "baseline": 2.13,
    "threads_today": 4,
    "baseline_days": 7
@@ -1369,7 +1369,7 @@
   },
   "T06": {
    "arrow": "down",
-   "today": 0.66,
+   "today": 0.4,
    "baseline": 1.74,
    "threads_today": 1,
    "baseline_days": 7
@@ -1418,9 +1418,9 @@
   },
   "T13": {
    "arrow": "flat",
-   "today": 1.84,
+   "today": 2.26,
    "baseline": 1.68,
-   "threads_today": 5,
+   "threads_today": 6,
    "baseline_days": 7
   },
   "T14": {
@@ -1432,7 +1432,7 @@
   },
   "T16": {
    "arrow": "flat",
-   "today": 6.63,
+   "today": 6.66,
    "baseline": 6.74,
    "threads_today": 17,
    "baseline_days": 7
@@ -1442,7 +1442,7 @@
  "new": [
   "th-55621382",
   "th-2d736ff5",
-  "th-6f184812",
+  "th-e3d5dd41",
   "th-4eddfab6",
   "th-0c487e07",
   "th-3ca27bbf",
@@ -1536,6 +1536,7 @@
  ],
  "growing": [
   "th-a6f141c4",
+  "th-f7ed1bfa",
   "th-8ee83aa2",
   "th-55e8cc94",
   "th-8bb55cfe"
