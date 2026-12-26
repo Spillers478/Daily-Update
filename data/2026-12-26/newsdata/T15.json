@@ -1,0 +1,482 @@
+{
+  "status": "success",
+  "totalResults": 28,
+  "results": [
+    {
+      "article_id": "574c3f3657822e09206212e1539b489e",
+      "link": "https://www.mdpi.com/2076-3417/17/1/217",
+      "title": "Applied Sciences, Vol. 17, Pages 217: Earth Observation and Other Overhead Data for Autonomous Ground Vehicles in Unstructured Environments: A Review",
+      "description": "Autonomous ground vehicles working off-road in agriculture, forestry, planetary exploration, disaster response and military operations increasingly use maps prepared in advance from satellite, orbital, airborne and unmanned aerial vehicle (UAV) data. This review examines how these overhead data serve localization, prior mapping, traversability assessment, route planning and air\u2013ground collaboration, and whether their terrestrial part, Earth observation (EO), brings information on soil state to vehicle autonomy. Web of Science searches returned 2389 autonomy and 535 trafficability records, and 400 primary studies were retained. Terrestrial autonomy studies relied mainly on UAV data and digital elevation models, and planetary rovers on orbital imagery. None of the 284 autonomy-side studies named Sentinel-1, Sentinel-2 or Landsat in the title, abstract or keywords, and 8 mentioned soil moisture or weather. The 132 trafficability studies used satellite soil moisture, reanalysis, Sentinel data and wetness indices to predict soil strength or wetness, but rarely produced inputs for a route planner. Only 1.0% of cross-stream study pairs shared a reference, compared with 5.1\u20135.8% of pairs from different domains within a stream. As far as the study metadata show, autonomy research treats overhead priors as static. Time-indexed cost maps combining terrain priors, EO-driven soil-state forecasts and vehicle feedback are proposed as a research direction that remains to be tested.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "earth observation",
+        "unmanned ground vehicles",
+        "path planning",
+        "traversability",
+        "trafficability"
+      ],
+      "creator": [
+        "dorijan rado\u010daj",
+        "mladen juri\u0161i\u0107",
+        "anamarija banaj"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 13:33:33",
+      "image_url": "https://mdpi-res.com/img/journals/applsci-logo-social.png?c706cab522490ca4",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.96,
+        "neutral": 88.87,
+        "positive": 10.17
+      },
+      "ai_tag": [
+        "research",
+        "science and innovations"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9a5d39cbdec16586192787dde3ebf07c",
+      "link": "https://www.mdpi.com/2076-3417/17/1/213",
+      "title": "Applied Sciences, Vol. 17, Pages 213: Beyond Prediction: Ethical and Governance Challenges in AI-Driven Disaster Risk Management",
+      "description": "Artificial Intelligence (AI) has become an integral component of contemporary Disaster Risk Management (DRM), supporting hazard forecasting, early warning, crisis mapping, damage assessment, emergency coordination, and decision support. Beyond technological performance and operational efficiency, its integration raises ethical, governance, and societal concerns. This study critically examines AI applications across the disaster management cycle and the challenges affecting their long-term effectiveness and legitimacy. A structured critical review of literature published between 2018 and 2024 was conducted using major scientific databases and relevant institutional sources. The analysis employed a thematic framework encompassing technological applications, ethical considerations, governance mechanisms, and institutional preparedness. The corpus comprised 59 publications, including 34 directly relevant AI\u2013DRM studies and 25 contextual publications. Within the core subset, 29 studies were classified as technical, applied, operational, or conceptual contributions, while five primarily addressed ethics and governance. Response and preparedness were the most frequently coded DRM phases, followed by prevention/mitigation and recovery. Recurring concerns include algorithmic bias, limited explainability, privacy risks, insufficient accountability mechanisms, and unequal access to technological resources. The findings highlight the importance of complementing technological innovation with transparent, accountable, inclusive, and human-centered governance frameworks to support effective AI integration in DRM.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "disaster risk management",
+        "ai governance",
+        "ethical ai",
+        "artificial intelligence",
+        "human-centered disaster management"
+      ],
+      "creator": [
+        "sotiria anastasiou",
+        "michail chalaris",
+        "spyros marinos paralikas"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 11:03:31",
+      "image_url": "https://mdpi-res.com/img/journals/applsci-logo-social.png?c706cab522490ca4",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.83,
+        "neutral": 95.16,
+        "positive": 2.01
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "science and innovations"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "491119005e8dd4ce40bbcb1c0184937e",
+      "link": "https://www.mdpi.com/2071-1050/19/1/173",
+      "title": "Sustainability, Vol. 19, Pages 173: How Does Institutional Memory Shape Urban Emergency Response Resilience? A Computational Experiment on Archival Data Governance",
+      "description": "During acute urban crises, emergency command centers often lack verified records on underground infrastructure, drainage capacity, and medical inventories. Viewing archival holdings as urban institutional memory, this study evaluates how record sharing, delivery timing, and experiential learning shape response resilience. Motivated by the 20 July 2021 Zhengzhou rainstorm, we develop a counterfactual agent-based model linking record custody and authorization to task assignment, facility repair, and secondary-risk containment. Across 35,210 simulated scenario runs, integrating technical and institutional reforms raises the 0\u20131 composite resilience index from 0.635 at baseline to 0.708. Single-track technical and institutional reforms yield comparable standalone gains that combine additively, whereas expanding record coverage alone offers limited benefits when delivery misses the decision window. Disabling institutional memory reduces resilience, while delivery latency dominates all other tested levers. Municipal authorities should therefore secure authorized within-window delivery before expanding holdings and embed record arrival as a timed dependency of dispatch.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "institutional memory",
+        "zhengzhou rainstorm of 20 july 2021",
+        "urban emergency resilience",
+        "agent-based model",
+        "archival data governance"
+      ],
+      "creator": [
+        "haijing yu",
+        "zhihui long",
+        "zhen he"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "environment",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 04:33:33",
+      "image_url": "https://mdpi-res.com/img/journals/sustainability-logo-social.png?3798e4e58c765aed",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.88,
+        "neutral": 83.02,
+        "positive": 16.1
+      },
+      "ai_tag": [
+        "research",
+        "eco-friendly"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "897e06874e2add2f66232500728624fd",
+      "link": "https://thethaiger.com/news/phuket/thailand-2004-tsunami-22nd-anniversary-andaman-warning-buoy",
+      "title": "Thailand to honour 2004 tsunami victims on 22nd anniversary",
+      "description": "Patong Municipality will hold a tsunami memorial at Loma Public Park on the beachfront on Saturday, December 26, marking 22 years since the 2004 tsunami reached Thailand\u2019s Andaman coast without warning and killed more than 5,000 people. Residents and visitors are invited to the service from 8am to noon, while communities in Phang Nga and \u2026 The story Thailand to honour 2004 tsunami victims on 22nd anniversary as seen on Thaiger News.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "phuket news"
+      ],
+      "creator": [
+        "ryan turner"
+      ],
+      "language": "english",
+      "country": [
+        "thailand"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:40:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 00:03:43",
+      "image_url": "https://thethaiger.com/wp-content/uploads/2026/12/2004-tsunami-2.jpg",
+      "video_url": null,
+      "source_id": "thethaiger",
+      "source_name": "Thaiger",
+      "source_priority": 30903,
+      "source_url": "https://thethaiger.com",
+      "source_icon": "https://i.newsdata.io/thethaiger.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.65,
+        "neutral": 7.62,
+        "positive": 91.73
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4ad5acb36c29149058740076ce2cbb95",
+      "link": "https://hospitalitynews.in/news/2004-boxing-day-tsunami-indias-lessons-after-22-years",
+      "title": "The 2004 Boxing Day Tsunami: 22 Years On",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": null,
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "sports"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 21:48:11",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 21:48:11",
+      "image_url": "https://hospitalitynews.in/uploads/images/202612/image_870x580_6b2e865c0ad2d.jpg",
+      "video_url": null,
+      "source_id": "hospitalitynews_in",
+      "source_name": "Hospitalitynews",
+      "source_priority": 1283297,
+      "source_url": "https://hospitalitynews.in",
+      "source_icon": "https://i.newsdata.io/hospitalitynews_in.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.01,
+        "neutral": 94.45,
+        "positive": 3.54
+      },
+      "ai_tag": [
+        "boxing"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9a7ec09bb327fefd2b18a0114d2aac16",
+      "link": "https://www.earth.com/environment/phone-data-reveals-where-travel-fell-most-after-hurricane-helene/",
+      "title": "Phone data reveals where travel fell most after Hurricane Helene",
+      "description": "Phone location data show where travel dropped most after Hurricane Helene, and why fewer trips may not mean people were safe at home.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "eric ralls",
+        "luis arrais"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 21:13:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 00:17:58",
+      "image_url": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/25191306/Hurricane-Helene-travel.jpg",
+      "video_url": null,
+      "source_id": "earth",
+      "source_name": "Earth.com",
+      "source_priority": 99999999,
+      "source_url": "https://www.earth.com",
+      "source_icon": "https://i.newsdata.io/earth.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 3.38,
+        "neutral": 95.82,
+        "positive": 0.8
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c5a92faf4ee9f95d2270bb37abbe3e2a",
+      "link": "https://hoodline.com/2026/12/homestead-lawmaker-s-bill-would-limit-state-local-immigration-enforcement-at-sensitive-sites/",
+      "title": "Homestead Lawmaker's Bill Would Limit State, Local Immigration Enforcement at Sensitive Sites",
+      "description": "Florida Bill Would Limit State, Local Immigration Enforcement at Sensitive Sites",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "miami"
+      ],
+      "creator": [
+        "carlos mendez"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 15:36:26",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 16:02:50",
+      "image_url": "https://img.hoodline.com/2026/12/homestead-lawmaker-s-bill-would-limit-state-local-immigration-enforcement-at-sensitive-sites.webp",
+      "video_url": null,
+      "source_id": "hoodline",
+      "source_name": "Hoodline",
+      "source_priority": 18806,
+      "source_url": "https://hoodline.com",
+      "source_icon": "https://i.newsdata.io/hoodline.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.48,
+        "neutral": 90.12,
+        "positive": 7.4
+      },
+      "ai_tag": [
+        "government",
+        "immigration and migrant issues"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "a1a828731c4607fc7206d36c12ac540d",
+      "link": "https://www.civilbeat.org/2026/12/how-civil-beat-served-hawaii-in-2026-and-where-were-going-next/",
+      "title": "How Civil Beat Served Hawai\u02bbi In 2026, And Where We\u2019re Going Next",
+      "description": "As Civil Beat expands its horizons, we continue to focus on the stories most likely to make a difference.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "neighbor islands",
+        "maui",
+        "kaua\u02bbi",
+        "big island",
+        "civil beat"
+      ],
+      "creator": [
+        "amy pyle"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 15:10:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 15:12:06",
+      "image_url": "https://i0.wp.com/www.civilbeat.org/wp-content/uploads/2026/12/kevin-fujii-otake-camp-kona-low-scaled.jpg?fit=2560%2C1920&ssl=1",
+      "video_url": null,
+      "source_id": "civilbeat_org",
+      "source_name": "Civilbeat Org",
+      "source_priority": 717726,
+      "source_url": "https://www.civilbeat.org",
+      "source_icon": "https://i.newsdata.io/civilbeat_org.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 6.16,
+        "neutral": 35.43,
+        "positive": 58.41
+      },
+      "ai_tag": [
+        "climate and weather",
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "97718e894d05b1d1c6ccffe7c857b4eb",
+      "link": "https://www.onclive.com/view/the-art-of-the-ensemble-a-lifelong-pursuit-of-harmony",
+      "title": "The Art of the Ensemble: A Lifelong Pursuit of Harmony",
+      "description": "From the operating room to the performance stage, Patrick I. Borgen, MD, has spent a career bringing people together across medicine and music.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "us"
+      ],
+      "creator": [
+        "andrea eleazar",
+        "mhs"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "entertainment",
+        "health"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 15:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 15:07:19",
+      "image_url": "https://cdn.sanity.io/images/0vv8moc6/onclive/2e646274a8ff43c8885af723bad5ae37b3efc784-1280x720.png?w=1200&fit=max&auto=format&q=75",
+      "video_url": null,
+      "source_id": "onclive",
+      "source_name": "Onclive",
+      "source_priority": 109114,
+      "source_url": "https://www.onclive.com",
+      "source_icon": "https://i.newsdata.io/onclive.jpg",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.82,
+        "neutral": 0.6,
+        "positive": 98.58
+      },
+      "ai_tag": [
+        "pharma and healthcare",
+        "entertainment"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "748577c2c1e6466a157b771df2a92d9e",
+      "link": "https://www.bundle.app/en/breaking-news/large-quake-advisory-ends-in-japan-58D7E690-D661-51A6-9F5F-C6A5A521E0F9",
+      "title": "Large quake advisory ends in Japan",
+      "description": "Large quake advisory ends in Japan Nhk World Japan . 15 Saat \u00d6nce The Japan Meteorological Age",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "nhk world japan"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 13:33:43",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 04:48:15",
+      "image_url": "https://static.bundle.app/news/51204681-80fc-5d88-9599-ba7e057648d8.jpg",
+      "video_url": null,
+      "source_id": "bundle_app",
+      "source_name": "Bundle",
+      "source_priority": 1204723,
+      "source_url": "https://www.bundle.app/tr",
+      "source_icon": "https://i.newsdata.io/bundle_app.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.04,
+        "neutral": 97.49,
+        "positive": 1.47
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798205623377935167"
+}
